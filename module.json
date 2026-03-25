@@ -13,9 +13,7 @@
 			"url": "modules/UA2025-ArcaneSubclasses/assets/banners/media-cover.webp"
 		}
 	],
-	"esmodules": [
-		"scripts/ua2025-arcane-subclasses.mjs"
-	],
+	"esmodules": ["scripts/ua2025-arcane-subclasses.mjs"],
 	"relationships": {
 		"systems": [
 			{
@@ -41,7 +39,7 @@
 		{
 			"name": "Henry Malinowski",
 			"discord": "hmalinowski",
-			"flags": {}
+			"url": "https://github.com/henry-malinowski"
 		}
 	],
 	"packs": [
