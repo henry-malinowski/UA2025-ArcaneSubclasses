@@ -25,6 +25,6 @@ Including Design from the source UA documents
 
 To install and use the UA2025-ArcaneSubclasses module for Foundry Virtual Tabletop, simply paste the following URL into the **Install Module** dialog on the Setup menu of the application.
 
-`https://raw.githubusercontent.com/henry-malinowski/UA2025-ArcaneSubclasses/master/module.json`
+`https://github.com/henry-malinowski/UA2025-ArcaneSubclasses/releases/latest/download/module.json`
 
 If you wish to manually install the module, you must clone or extract it into the `Data/modules/UA2025-ArcaneSubclasses` folder. You may do this by cloning the repository or downloading a zip archive from the [Releases Page](https://github.com/henry-malinowski/UA2025-ArcaneSubclasses/releases).
