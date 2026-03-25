@@ -1,16 +1,25 @@
 ![](https://img.shields.io/badge/Foundry-v13-informational)
 
 # UA2025-ArcaneSubclasses
+
 A Foundry implementation of the UA2025-ArcaneSubclasses document released on D&amp;DBeyond by WoTC
 
 # Features
-* Full subclass integration in the FoundryVTT compendium system of the 2 ArcanaSubclasses UA documents.
-* Foundry use notes to aid in correctly using features.
+
+- Full subclass integration in the FoundryVTT compendium system of the 2 ArcanaSubclasses UA documents.
+- Foundry use notes to aid in correctly using features.
 
 ## New Compendia
+
 <img src="https://raw.githubusercontent.com/henry-malinowski/UA2025-ArcaneSubclasses/refs/heads/main/github-assets/example_1.png">
 
 <img src="https://raw.githubusercontent.com/henry-malinowski/UA2025-ArcaneSubclasses/refs/heads/main/github-assets/example_2.png">
+
+## Journal Integration
+
+Including Design from the source UA documents
+
+<img src="https://raw.githubusercontent.com/henry-malinowski/UA2025-ArcaneSubclasses/refs/heads/main/github-assets/example_3.png">
 
 # Installation Instructions
 
