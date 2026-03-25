@@ -1,0 +1,107 @@
+folder: qNPbqQvQZqEX9v8r
+name: Distant Transposition
+type: feat
+_id: uawzdDistantTran
+img: icons/magic/lightning/bolt-beam-strike-blue.webp
+system:
+  activities:
+    wJryjzozDFALSL3t:
+      type: utility
+      _id: wJryjzozDFALSL3t
+      sort: 0
+      activation:
+        type: shortRest
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '-@abilities.int.mod'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdBenignTrans
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: Regain Use on a Short Rest
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>The range of your Benign Transposition feature increases to 60 feet.
+      Additionally, you now regain all expended uses of it when you finish a
+      Short or Long Rest.</p>
+    chat: ''
+  identifier: distant-transposition
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 6
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Conjurer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472034485
+  modifiedTime: 1774472034485
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdDistantTran'

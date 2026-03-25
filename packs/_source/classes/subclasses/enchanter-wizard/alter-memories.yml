@@ -1,0 +1,75 @@
+folder: mt9Ef0iP4qvWN1Jt
+name: Alter Memories
+type: feat
+_id: uawzdAlterMemori
+img: icons/magic/control/hypnosis-mesmerism-eye.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You can reliably enchant creatures and alter their memories. You always
+      have the
+      <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplModifyMemo]{Modify
+      Memory}</em> spell prepared. When you cast the spell, you can target a
+      second creature with it if that creature is within range of the spell.</p>
+    chat: ''
+  identifier: alter-memories
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: fd9D9vciZFtSwdaP
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplModifyMemo
+        optional: false
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      value: {}
+      level: 14
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 14
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Enchanter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472075703
+  modifiedTime: 1774472075703
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdAlterMemori'

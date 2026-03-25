@@ -1,0 +1,124 @@
+folder: mt9Ef0iP4qvWN1Jt
+name: Enchanting Conversationalist
+type: feat
+_id: uawzdEnchantingC
+img: icons/magic/control/mouth-smile-deception-purple.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You gain proficiency in one of the following skills of your choice:
+      Deception, Intimidation, or Persuasion.</p><p>In addition, when you make
+      an ability check with the chosen skill, you gain a bonus to the check
+      equal to your Intelligence modifier (minimum of +1).</p>
+    chat: ''
+  identifier: enchanting-conversationalist
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: Trait
+      _id: 0lBoW3jBdZkVgThG
+      configuration:
+        allowReplacements: false
+        choices:
+          - count: 1
+            pool:
+              - skills:dec
+              - skills:itm
+              - skills:per
+        grants: []
+        mode: default
+      value:
+        chosen: []
+      level: 3
+      title: Enchanting Talker
+      hint: >-
+        You also gain proficiency in one of these skills of your choice:
+        Deception, Intimidation, or Persuasion.
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Enchanter
+  type:
+    value: class
+    subtype: ''
+effects:
+  - name: Enchanting Talker
+    img: icons/magic/control/mouth-smile-deception-purple.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdEnchantingC
+    _id: doySGLwMhnnnB1OF
+    type: base
+    system: {}
+    changes:
+      - key: system.skills.dec.bonuses.check
+        mode: 2
+        value: (max(1,@abilities.int.mod))
+        priority: null
+      - key: system.skills.itm.bonuses.check
+        mode: 2
+        value: (max(1,@abilities.int.mod))
+        priority: null
+      - key: system.skills.prf.bonuses.check
+        mode: 2
+        value: (max(1,@abilities.int.mod))
+        priority: null
+      - key: system.skills.per.bonuses.check
+        mode: 2
+        value: (max(1,@abilities.int.mod))
+        priority: null
+    disabled: false
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: false
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdEnchantingC.doySGLwMhnnnB1OF'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472083870
+  modifiedTime: 1774472083992
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdEnchantingC'

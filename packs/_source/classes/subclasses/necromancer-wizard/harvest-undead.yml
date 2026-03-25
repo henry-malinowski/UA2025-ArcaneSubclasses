@@ -1,0 +1,118 @@
+folder: Ob2PwZO5R0Qxi2uA
+name: Harvest Undead
+type: feat
+_id: uawzdHarvestUnde
+img: icons/magic/death/undead-zombie-grave-green.webp
+system:
+  activities:
+    438PrUODn8ksY0xA:
+      type: heal
+      _id: 438PrUODn8ksY0xA
+      sort: 0
+      activation:
+        type: reaction
+        value: null
+        override: false
+        condition: When you are Bloodied but not killed outright
+      consumption:
+        scaling:
+          allowed: false
+          max: '9'
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      healing:
+        number: null
+        denomination: null
+        types:
+          - healing
+        custom:
+          enabled: true
+          formula: '@classes.wizard.levels'
+        scaling:
+          number: 1
+          mode: ''
+          formula: ''
+        bonus: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You have learned more secrets about the nuances of life and death.
+      Immediately after you become &amp;Reference[Bloodied] but aren’t killed
+      outright from taking damage, you can take a
+      &amp;Reference[Reaction]{Reaction} to reduce an Undead creature under your
+      control that you can see to 0 &amp;Reference[Hit Points]. You then
+      immediately regain a number of Hit Points equal to [[/heal
+      @classes.wizard.levels]]{your Wizard level}.</p>
+    chat: ''
+  identifier: harvest-undead
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 10
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Necromancer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472225694
+  modifiedTime: 1774472225694
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdHarvestUnde'

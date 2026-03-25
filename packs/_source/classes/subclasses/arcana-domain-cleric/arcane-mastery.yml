@@ -1,0 +1,291 @@
+folder: 6yumGPEfNwqQ8LXg
+name: Arcane Mastery
+type: feat
+_id: uaclcArcaneMaste
+img: icons/magic/symbols/triangle-glow-purple.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You learn four
+      @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{Wizard
+      spells}, one from each of levels 6, 7, 8, and 9. You thereafter always
+      have those spells prepared. Whenever you gain a Cleric level, you can
+      replace one of these spells with another Wizard spell of the same
+      level.</p><section class="secret" id="secret-Go7482xdZ5D9oyOs"><p><span
+      style="font-family:'Roboto Condensed', sans-serif"><strong
+      style="box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:var(--color-scrollbar)
+      var(--color-scrollbar-track)">Foundry Note</strong></span></p><p
+      style="box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:var(--color-scrollbar)
+      var(--color-scrollbar-track);margin:0.5em 0px;color:rgb(207, 210,
+      218);font-family:'Roboto Condensed',
+      sans-serif;font-size:13px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:start"><span
+      style="font-family:'Roboto Condensed', sans-serif">You will be prompted
+      for these Wizard spells while leveling up.</span></p></section>
+    chat: ''
+  identifier: arcane-mastery
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemChoice
+      title: Level 6 Spell
+      _id: EqSCEXVe5q9f6ioh
+      configuration:
+        allowDrops: true
+        choices:
+          '17':
+            count: 1
+            replacement: false
+          '18':
+            count: null
+            replacement: true
+          '19':
+            count: null
+            replacement: true
+          '20':
+            count: null
+            replacement: true
+        pool:
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbArcaneGate000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplChainLight
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplCircleofDe
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplContingenc
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplCreateUnde
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDisintegra
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDrawmijsIn
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplEyebite000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplFleshtoSto
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplGlobeofInv
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplGuardsandW
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMagicJar00
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMassSugges
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMoveEarth0
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplOtilukesFr
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplOttosIrres
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplProgrammed
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplSummonFien
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplSunbeam000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTashasBubb
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTrueSeeing
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplWallofIce0
+        restriction:
+          list:
+            - class:wizard
+          level: '6'
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+        type: spell
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        You learn four Wizard spells, one from each of levels 6, 7, 8, and 9.
+        You thereafter always have those spells prepared. Whenever you gain a
+        Cleric level, you can replace one of these spells with another Wizard
+        spell of the same level.
+    - type: ItemChoice
+      title: Level 7 Spell
+      _id: dMZm9ZhKNsb7HU94
+      configuration:
+        allowDrops: true
+        choices:
+          '17':
+            count: 1
+            replacement: false
+          '18':
+            count: null
+            replacement: true
+          '19':
+            count: null
+            replacement: true
+          '20':
+            count: null
+            replacement: true
+        pool:
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDelayedBla
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplEtherealne
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplFingerofDe
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplForcecage0
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMirageArca
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbMagnificentMa
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbswdMordenkain
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplPlaneShift
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplPrismaticS
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplProjectIma
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplReverseGra
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplSequester0
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplSimulacrum
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplSymbol0000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTeleport00
+        restriction:
+          list:
+            - class:wizard
+          level: '7'
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+        type: spell
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        You learn four Wizard spells, one from each of levels 6, 7, 8, and 9.
+        You thereafter always have those spells prepared. Whenever you gain a
+        Cleric level, you can replace one of these spells with another Wizard
+        spell of the same level.
+    - type: ItemChoice
+      title: Level 8 Spell
+      _id: 8E9pIr0D5X5wUoYE
+      configuration:
+        allowDrops: true
+        choices:
+          '17':
+            count: 1
+            replacement: false
+          '18':
+            count: null
+            replacement: true
+          '19':
+            count: null
+            replacement: true
+          '20':
+            count: null
+            replacement: true
+        pool:
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplAntimagicF
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplAntipathyS
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplBefuddleme
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplClone00000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplControlWea
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDemiplane0
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDominateMo
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplIncendiary
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMaze000000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMindBlank0
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplPowerWordS
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplSunburst00
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTelepathy0
+        restriction:
+          list:
+            - class:wizard
+          level: '8'
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+        type: spell
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        You learn four Wizard spells, one from each of levels 6, 7, 8, and 9.
+        You thereafter always have those spells prepared. Whenever you gain a
+        Cleric level, you can replace one of these spells with another Wizard
+        spell of the same level.
+    - type: ItemChoice
+      title: Level 9 Spell
+      _id: l1LpPW5p7ne7ZbWh
+      configuration:
+        allowDrops: true
+        choices:
+          '17':
+            count: 1
+            replacement: false
+          '18':
+            count: null
+            replacement: true
+          '19':
+            count: null
+            replacement: true
+          '20':
+            count: null
+            replacement: true
+        pool:
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplAstralProj
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplForesight0
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplGate000000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplImprisonme
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMeteorSwar
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplPowerWordK
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplPrismaticW
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplShapechang
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTimeStop00
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTruePolymo
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplWeird00000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplWish000000
+        restriction:
+          list:
+            - class:wizard
+          level: '9'
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 1
+        type: spell
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        You learn four Wizard spells, one from each of levels 6, 7, 8, and 9.
+        You thereafter always have those spells prepared. Whenever you gain a
+        Cleric level, you can replace one of these spells with another Wizard
+        spell of the same level.
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 17
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcana Domain
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471900651
+  modifiedTime: 1774471900651
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaclcArcaneMaste'

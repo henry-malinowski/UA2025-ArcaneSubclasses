@@ -1,0 +1,111 @@
+folder: GEQGVwgZCrX4bkry
+name: Troll Tattoo
+type: feat
+_id: uaTattooTroll000
+img: icons/skills/wounds/injury-stitched-flesh-red.webp
+system:
+  activities:
+    YdqJ9ihd5JUeYhNx:
+      type: heal
+      _id: YdqJ9ihd5JUeYhNx
+      sort: 0
+      activation:
+        type: turnStart
+        override: false
+        condition: When you are Bloodied with at least 1 Hit Point
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      healing:
+        types:
+          - healing
+        custom:
+          enabled: true
+          formula: 5+@abilities.wis.mod
+        scaling:
+          number: 1
+        number: null
+        denomination: null
+        bonus: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: []
+  description:
+    value: >-
+      <p>At the start of each of your turns, you regain Hit Points equal to
+      [[/heal 5+@abilities.wis.mod]]{5 plus your Wisdom modifier} if you are
+      &amp;Reference[Bloodied] and have at least 1 Hit Point. Any severed body
+      part regrows after you finish a &amp;Reference[Short Rest]{Short} or
+      &amp;Reference[Long Rest].</p>
+    chat: ''
+  identifier: troll-tattoo
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 17
+  properties: []
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471617320
+  modifiedTime: 1774471617320
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaTattooTroll000'

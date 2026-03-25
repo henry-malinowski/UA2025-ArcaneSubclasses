@@ -1,0 +1,106 @@
+folder: enRMGLXpMJheNlU5
+name: Necromancer
+type: subclass
+_id: uawzdNecromancer
+img: modules/UA2025-ArcaneSubclasses/assets/icons/classes/necromancer.webp
+system:
+  description:
+    value: >-
+      <blockquote><p>Command the Powers of Death and
+      Undeath</p></blockquote><p>You explore the cosmic forces of life, death,
+      and undeath. As a Necromancer, you learn to manipulate the energy that
+      animates all creatures. As you progress, you learn to use magic to drain
+      the life force from a creature and transform its vital energy into magical
+      power. Many see Necromancers as menacing or villainous, though not all
+      Necromancers are evil. Nevertheless, the manipulation of life and death is
+      considered taboo in many societies.</p>
+    chat: ''
+  identifier: necromancer
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: 73R60evLujKb4viG
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdSavantNecro
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdSpellbookNe
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: caxfxrLwagwUyOWb
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdUndeadThral
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdGravePower0
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: '1'
+            per: lr
+            requireSlot: false
+          method: spell
+          prepared: 2
+      value: {}
+      level: 6
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: oT7siNuRcfjBqZLN
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdHarvestUnde
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 10
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: YaWC28GMeNqYiMrD
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdDeathsMaste
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 14
+      title: Subclass Features
+      hint: ''
+  classIdentifier: wizard
+  spellcasting:
+    progression: none
+    preparation:
+      formula: ''
+    ability: ''
+effects: []
+sort: 101563
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471762771
+  modifiedTime: 1774472254721
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdNecromancer'

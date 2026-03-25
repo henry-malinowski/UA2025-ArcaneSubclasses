@@ -1,0 +1,19 @@
+type: Item
+folder: null
+name: Subclasses
+color: null
+sorting: a
+_id: enRMGLXpMJheNlU5
+description: ''
+sort: 100000
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774466086228
+  modifiedTime: 1774466200965
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!folders!enRMGLXpMJheNlU5'

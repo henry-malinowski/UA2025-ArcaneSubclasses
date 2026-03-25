@@ -1,0 +1,56 @@
+folder: 7RsWeF4Wijwb6wpQ
+name: Visage of the Ancestor
+type: feat
+_id: uascrVisageofthe
+img: icons/magic/air/air-burst-spiral-blue-gray.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Choose the form your ancestor takes, which might resemble the ancestor
+      in life or a symbolic creature. While your
+      @UUID[Compendium.dnd-players-handbook.classes.Item.phbscrInnateSorc]{Innate
+      Sorcery} feature is active, this form appears in a spectral haze around
+      you, and you have &amp;Reference[Advantage] on any ability check you make
+      as part of the &amp;Reference[Influence] action.</p>
+    chat: ''
+  identifier: visage-of-the-ancestor
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Ancestral Sorcery
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471875561
+  modifiedTime: 1774471875561
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uascrVisageofthe'

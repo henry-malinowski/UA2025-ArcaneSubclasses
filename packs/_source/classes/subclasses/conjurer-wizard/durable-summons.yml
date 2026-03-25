@@ -1,0 +1,191 @@
+folder: qNPbqQvQZqEX9v8r
+name: Durable Summons
+type: feat
+_id: uawzdDurableSumm
+img: icons/magic/life/heart-cross-strong-blue.webp
+system:
+  activities:
+    4k3sTtT4qtcHpEsV:
+      type: heal
+      _id: 4k3sTtT4qtcHpEsV
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: >-
+          When you cast a Conjuration spell to summon or create another creature
+          using a spell slot
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: dFBXMexvdizQY3oX
+          level: {}
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      healing:
+        number: null
+        denomination: null
+        types:
+          - temphp
+        custom:
+          enabled: true
+          formula: 2*@classes.wizard.levels
+        scaling:
+          number: 1
+        bonus: ''
+      name: Temporary Hit Points
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>When you cast a Conjuration spell to summon or create a creature using
+      a spell slot, that creature gains Temporary Hit Points equal to twice your
+      Wizard level when it first appears. While it has these Temporary Hit
+      Points, the creature has Resistance to every damage type except Force,
+      Necrotic, Psychic, and Radiant.</p>
+    chat: ''
+  identifier: durable-summons
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 6
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Conjurer
+  type:
+    value: class
+    subtype: ''
+effects:
+  - name: Durable Summon
+    img: icons/magic/life/heart-cross-strong-blue.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdDurableSumm
+    transfer: false
+    _id: dFBXMexvdizQY3oX
+    type: base
+    system: {}
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: acid
+        priority: null
+      - key: system.traits.dr.value
+        mode: 2
+        value: bludgeoning
+        priority: null
+      - key: system.traits.dr.value
+        mode: 2
+        value: cold
+        priority: null
+      - key: system.traits.dr.value
+        mode: 2
+        value: fire
+        priority: null
+      - key: system.traits.dr.value
+        mode: 2
+        value: lightning
+        priority: null
+      - key: system.traits.dr.value
+        mode: 2
+        value: piercing
+        priority: null
+      - key: system.traits.dr.value
+        mode: 2
+        value: poison
+        priority: null
+      - key: system.traits.dr.value
+        mode: 2
+        value: slashing
+        priority: null
+      - key: system.traits.dr.value
+        mode: 2
+        value: thunder
+        priority: null
+    disabled: false
+    duration:
+      startTime: null
+      combat: null
+      seconds: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: >-
+      <p>While this summon has temporary hit points, it has Resistence to every
+      damage type except Force, Necrotic, Psychic, and Radiant.</p>
+    tint: '#ffffff'
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdDurableSumm.dFBXMexvdizQY3oX'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472041252
+  modifiedTime: 1774472041380
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdDurableSumm'

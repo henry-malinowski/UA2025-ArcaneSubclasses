@@ -1,0 +1,134 @@
+folder: leqfU0wClp52hA4n
+name: Grasping Shot
+type: feat
+_id: uaAshtGrasping00
+img: icons/magic/control/debuff-chains-ropes-net-red-orange.webp
+system:
+  activities:
+    TowvhNqsmgFQQI3f:
+      type: save
+      _id: TowvhNqsmgFQQI3f
+      sort: 0
+      activation:
+        type: action
+        value: null
+        override: false
+        condition: When you hit a creature and deal damage to it
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: minute
+        concentration: false
+        override: false
+        value: '1'
+      effects: []
+      range:
+        override: false
+        units: any
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        parts:
+          - custom:
+              enabled: true
+              formula: '@scale.arcane-archer.arcane-shot-die.die'
+            number: null
+            denomination: 0
+            bonus: ''
+            types:
+              - slashing
+            scaling:
+              number: 1
+        onSave: full
+      save:
+        ability:
+          - str
+        dc:
+          calculation: int
+          formula: ''
+      name: Grasping Shot
+      img: systems/dnd5e/icons/svg/statuses/restrained.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your ammunition creates clutching brambles around your target. The
+      creature you hit takes additional Slashing damage equal to [[/damage
+      @scale.arcane-archer.arcane-shot-die.die slashing]]{one roll of your
+      Arcane Shot Die} and must succeed on a [[/save str
+      dc=@abilities.int.dc]]{Strength saving throw} or have the
+      &amp;Reference[Restrained] condition for 1 minute or until you use this
+      option again. The target or a creature within reach of it can take an
+      action to make a [[/check ability=strength skill=athletics
+      dc=@abilities.int.dc]]{Strength (Athletics)} check against your Arcane
+      Shot DC, removing the brambles and ending the Restrained condition on the
+      target on a successful check.</p>
+    chat: ''
+  identifier: grasping-shot
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: null
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: arcaneShot
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471464883
+  modifiedTime: 1774471939839
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaAshtGrasping00'

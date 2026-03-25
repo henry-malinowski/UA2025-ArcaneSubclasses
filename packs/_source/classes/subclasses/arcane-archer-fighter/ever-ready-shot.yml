@@ -1,0 +1,109 @@
+folder: rvEqhRaVX1tvgcQd
+name: Ever Ready Shot
+type: feat
+_id: uaftrEverReadySh
+img: icons/weapons/ammunition/arrows-war-red.webp
+system:
+  activities:
+    q8CWNLhacjpRXxK6:
+      type: utility
+      _id: q8CWNLhacjpRXxK6
+      sort: 0
+      activation:
+        type: encounter
+        value: null
+        override: false
+        condition: When you roll Initiative
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '-1'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>When you roll &amp;Reference[Initiative] and have no uses of
+      @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0]{Arcane
+      Shot} left, you regain one expended use of it.</p>
+    chat: ''
+  identifier: ever-ready-shot
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 10
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471957355
+  modifiedTime: 1774471957355
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaftrEverReadySh'

@@ -1,0 +1,119 @@
+folder: qNPbqQvQZqEX9v8r
+name: Benign Transposition
+type: feat
+_id: uawzdBenignTrans
+img: icons/magic/control/energy-stream-link-white.webp
+system:
+  activities:
+    iqWHMROovCFrTnR3:
+      type: utility
+      _id: iqWHMROovCFrTnR3
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: ft
+        special: ''
+        value: '@scale.conjurer.benign-transposition-range'
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+          size: ''
+          count: ''
+        affects:
+          choice: false
+          type: space
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: Teleport
+      img: systems/dnd5e/icons/svg/schools/conjuration.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: max(1,@abilities.int.mod)
+  description:
+    value: >-
+      <p>As a Bonus Action, you teleport up to 30 feet to an unoccupied space
+      that you can see. Alternatively, you can choose a space within range that
+      is occupied by a Medium or smaller creature. If that creature is willing,
+      you both teleport, swapping places.</p><p>You can use this feature a
+      number of times equal to your Intelligence modifier (minimum of once), and
+      you regain all expended uses when you finish a Long Rest.</p>
+    chat: ''
+  identifier: benign-transposition
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Conjurer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471999829
+  modifiedTime: 1774471999829
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdBenignTrans'

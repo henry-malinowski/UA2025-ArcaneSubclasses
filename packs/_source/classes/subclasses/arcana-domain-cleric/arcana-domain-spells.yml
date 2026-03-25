@@ -1,0 +1,164 @@
+folder: 6yumGPEfNwqQ8LXg
+name: Arcana Domain Spells
+type: feat
+_id: uaclcArcanaSpell
+img: icons/magic/light/projectiles-pink-purple.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your connection to this divine domain ensures you always have certain
+      spells ready. When you reach a Cleric level specified in the Arcana Domain
+      Spells table, you thereafter always have the listed spells
+      prepared.</p><table><caption>Arcana Domain
+      Spells</caption><thead><tr><td>Cleric Level</td><td>Prepared
+      Spells</td></tr></thead><tbody><tr><td>3</td><td><p>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDetectMagi]{Detect
+      Magic},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMagicMissi]{Magic
+      Missile},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMagicWeapo]{Magic
+      Weapon},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplNystulsMag]{Nystul’s
+      Magic
+      Aura}</p></td></tr><tr><td>5</td><td>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplCounterspe]{Counterspell},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDispelMagi]{Dispel
+      Magic}</td></tr><tr><td>7</td><td>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplArcaneEye0]{Arcane
+      Eye},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLeomundsSe]{Leomund’s
+      Secret
+      Chest}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplBigbysHand]{Bigby’s
+      Hand},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplTeleportat]{Teleportation
+      Circle}</td></tr></tbody></table><section class="secret"
+      id="secret-Z9pAhvumQlf7onuP"><p><strong>Foundry Note</strong></p><p>These
+      spells are granted automatically as you advance.</p></section>
+    chat: ''
+  identifier: arcana-domain-spells
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: ANJEYhFj8tn82LeB
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDetectMagi
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMagicMissi
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMagicWeapo
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplNystulsMag
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          method: spell
+          prepared: 2
+      value: {}
+      level: 3
+      title: Cleric Level 3
+      hint: ''
+    - type: ItemGrant
+      _id: 4xpYheG93f5jTlJV
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplCounterspe
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDispelMagi
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          method: spell
+          prepared: 2
+      value: {}
+      level: 5
+      title: Cleric Level 5
+      hint: ''
+    - type: ItemGrant
+      _id: Dq7WcqoeXB7RB3fm
+      configuration:
+        items:
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplArcaneEye0
+            optional: false
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplLeomundsSe
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          method: spell
+          prepared: 2
+      value: {}
+      level: 7
+      title: Cleric Level 7
+      hint: ''
+    - type: ItemGrant
+      _id: o0iMhv6OAiYR6nso
+      configuration:
+        items:
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplBigbysHand
+            optional: false
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTeleportat
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          method: spell
+          prepared: 2
+      value: {}
+      level: 9
+      title: Cleric Level 9
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Arcana Domain
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471884183
+  modifiedTime: 1774471884183
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaclcArcanaSpell'

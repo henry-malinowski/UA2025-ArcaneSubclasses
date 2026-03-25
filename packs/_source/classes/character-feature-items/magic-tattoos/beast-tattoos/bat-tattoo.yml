@@ -1,0 +1,113 @@
+folder: sF8vjJX53gna5fsd
+name: Bat Tattoo
+type: feat
+_id: uaTattooBat00000
+img: icons/creatures/mammals/bats-movement-flying-black.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You know the
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDancingLig]{Dancing
+      Lights} cantrip. You also gain &amp;Reference[Blindsight] with a range of
+      10 feet.</p>
+    chat: ''
+  identifier: bat-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: FRLgeERrbrqBiaKX
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDancingLig
+        optional: false
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      value: {}
+      level: 0
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: magicTattoos
+effects:
+  - name: Blindsight
+    img: icons/creatures/mammals/bats-movement-flying-black.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooBat00000
+    _id: 7tBngdvWHG2FGMPH
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.senses.blindsight
+        mode: 4
+        value: '10'
+        priority: null
+    disabled: false
+    duration:
+      startTime: null
+      combat: null
+      seconds: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uaTattooBat00000.7tBngdvWHG2FGMPH'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471523574
+  modifiedTime: 1774471523694
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaTattooBat00000'

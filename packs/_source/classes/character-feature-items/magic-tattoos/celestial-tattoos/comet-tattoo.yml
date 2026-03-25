@@ -1,0 +1,107 @@
+folder: HRUOftmk8gEaiIth
+name: Comet Tattoo
+type: feat
+_id: uaTattooComet000
+img: icons/magic/earth/projectile-stone-boulder-orange.webp
+system:
+  activities:
+    x0b33q4pOxPKmoAQ:
+      type: utility
+      name: Expend Focus
+      _id: x0b33q4pOxPKmoAQ
+      sort: 0
+      activation:
+        type: ''
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.dnd-players-handbook.classes.Item.phbmnkMonksFocus
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: Add to Wisdom check
+        formula: '@scale.monk.die.die'
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>When you take the &amp;Reference[Search] action, you can expend 1 Focus
+      Point to roll your Martial Arts die and add the number rolled to the
+      Wisdom check.</p>
+    chat: ''
+  identifier: comet-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 6
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: magicTattoos
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471568767
+  modifiedTime: 1774471568767
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaTattooComet000'

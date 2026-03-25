@@ -1,0 +1,268 @@
+folder: 7Fg2bmqjqPI3EXTf
+name: Hexblade's Curse
+type: feat
+_id: uawlkHexbladesCu
+img: icons/magic/unholy/barrier-fire-pink.webp
+system:
+  activities:
+    UwUSU0p8WQ9JLng7:
+      type: utility
+      _id: UwUSU0p8WQ9JLng7
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: minute
+        concentration: false
+        override: false
+        value: '1'
+      effects:
+        - _id: aMqSTMVu689T6F4V
+          level: {}
+      range:
+        override: false
+        units: ft
+        special: ''
+        value: '30'
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: Apply Curse
+      img: icons/magic/unholy/barrier-fire-pink.webp
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    8EVkxVr6dDSloRPU:
+      type: heal
+      _id: 8EVkxVr6dDSloRPU
+      sort: 0
+      activation:
+        type: ''
+        value: null
+        override: false
+        condition: >-
+          When the target cursed by your Hexblade's Curse drops to zero hit
+          points.
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      healing:
+        number: 1
+        denomination: 8
+        types:
+          - healing
+        custom:
+          enabled: false
+        scaling:
+          number: 1
+        bonus: '@abilities.cha.mod'
+      name: Hungering Hex
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: max(1,@abilities.cha.mod)
+  description:
+    value: >-
+      <p>Your patron grants you the power to curse and hinder your foes. As a
+      Bonus Action, choose one creature you can see within 30 feet of yourself.
+      The target is cursed for 1 minute, during which you gain the benefits
+      below. The curse ends early if you use this feature again, if you dismiss
+      it (no action required), or die.</p><p>You can use this feature a number
+      of times equal to your Charisma modifier (minimum of once), and you regain
+      all expended uses when you finish a Long Rest. When you cast a spell using
+      a spell slot that curses a target, you can use your Hexblade’s Curse as a
+      part of casting that spell instead of taking a Bonus Action. When you do
+      so, the target of the spell is the target of your Hexblade’s Curse, and
+      your Hexblade’s Curse’s duration is either 1 minute or the spell’s
+      duration, whichever is longer.</p><p><strong>Hungering Hex.</strong> When
+      the target cursed by your Hexblade’s Curse drops to 0 Hit Points, you
+      regain Hit Points equal to 1d8 plus your Charisma
+      modifier.</p><p><strong>Accursed Shield.</strong> While you aren’t wearing
+      armor or wielding a Shield, you gain a +2 bonus to AC while you are within
+      10 feet of the target cursed by your Hexblade’s Curse.</p><section
+      id="secret-zY4YLOCtgtxUbsGU" class="secret"><p><strong>Foundry
+      Note</strong></p><p>This applies a disabled active effect to your
+      character; which can be manually enabled/disabled according to the
+      Accursed Shield benefit of this feature. </p></section>
+    chat: ''
+  identifier: hexblades-curse
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Hexblade Patron
+  type:
+    value: class
+    subtype: ''
+effects:
+  - name: Hexblade's Curse
+    img: icons/magic/unholy/barrier-fire-pink.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkHexbladesCu
+    transfer: false
+    _id: aMqSTMVu689T6F4V
+    type: base
+    system: {}
+    changes: []
+    disabled: false
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    statuses:
+      - cursed
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawlkHexbladesCu.aMqSTMVu689T6F4V'
+  - name: Accursed Shield
+    img: icons/magic/defensive/shield-barrier-glowing-triangle-magenta.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkHexbladesCu
+    _id: 75aJfo9xB4kkS9pY
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '2'
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: false
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawlkHexbladesCu.75aJfo9xB4kkS9pY'
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    riders:
+      activity: []
+      effect: []
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472173501
+  modifiedTime: 1774472173624
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawlkHexbladesCu'

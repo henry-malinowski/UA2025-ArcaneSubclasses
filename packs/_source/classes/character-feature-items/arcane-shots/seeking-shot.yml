@@ -1,0 +1,173 @@
+folder: leqfU0wClp52hA4n
+name: Seeking Shot
+type: feat
+_id: uaAshtSeeking000
+img: icons/skills/ranged/arrow-flying-white-blue.webp
+system:
+  activities:
+    uymG03dFjYTfs6Ij:
+      type: save
+      _id: uymG03dFjYTfs6Ij
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: >-
+          When you would make a ranged attack using a weapon with the Ammunition
+          property
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: any
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: A creature you have seen in the last minute.
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        parts:
+          - custom:
+              enabled: true
+              formula: 2d@scale.arcane-archer.arcane-shot-die.faces
+            number: null
+            denomination: 0
+            bonus: ''
+            types:
+              - force
+            scaling:
+              number: 1
+        onSave: half
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: int
+          formula: ''
+      name: Seeking Shot
+      img: systems/dnd5e/icons/svg/activity/forward.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your ammunition can seek out a target. When you use this option, you
+      don’t make an attack roll for the attack. Instead, choose one creature you
+      have seen in the last minute. The ammunition flies toward that creature,
+      moving around corners if necessary and &amp;Reference[Half Cover] and
+      &amp;Reference[Three-Quarters Cover]. If the target is within your
+      weapon’s long range, the target must make a [[/save dex
+      dc=@abilities.int.dc]]{Dexterity saving throw}. On a failed save, the
+      target takes damage as if it were hit plus additional Force damage equal
+      to [[/damage 2d@scale.arcane-archer.arcane-shot-die.faces force]]{two
+      rolls of your Arcane Shot Die}, and you learn the target’s current
+      location. On a successful save, the target takes half as much damage only.
+      If the target is beyond your weapon’s long range, the ammunition
+      disappears after traveling as far as it can.</p><section class="secret"
+      id="secret-UM7QHHmp9xECeD3D"><p><strong>Foundry Note</strong></p><p>This
+      activity doesn't add your attack's normal damage. To add it, click your
+      weapon as if you were making an attack, but only click the damage portion.
+      Alternatively, add the damage as a situational bonus with a damage type
+      noted. For example, "(1d8+5)[piercing]"</p></section>
+    chat: ''
+  identifier: seeking-shot
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: null
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: arcaneShot
+effects:
+  - type: enchantment
+    name: Seeking Shot
+    img: icons/skills/ranged/arrow-flying-white-blue.webp
+    disabled: true
+    _id: 47gKrsSwzvVem2aa
+    system: {}
+    changes: []
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags: {}
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uaAshtSeeking000.47gKrsSwzvVem2aa'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471493915
+  modifiedTime: 1774471939839
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaAshtSeeking000'

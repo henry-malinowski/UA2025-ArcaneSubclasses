@@ -1,0 +1,125 @@
+folder: ruUJ3IBKmm07XVJU
+name: Transmuter's Stone
+type: feat
+_id: uawzdTransmuters
+img: icons/commodities/stone/ore-chunk-purple-brown.webp
+system:
+  activities:
+    QFoBdIq6Mnh9odpo:
+      type: utility
+      _id: QFoBdIq6Mnh9odpo
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: When you cast a Transmutation spell using a spell slot.
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: Change Benefit
+      img: systems/dnd5e/icons/svg/schools/transmutation.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '1'
+  description:
+    value: >-
+      <p>When you finish a Long Rest, you can create a magic stone that lasts
+      until you use this feature again. The stone is a Tiny object, and you can
+      use it as a Spellcasting Focus for your Wizard spells. A creature with the
+      stone in its possession gains proficiency in Constitution saving throws
+      and one of the following benefits, which you choose when you create the
+      stone. You can change the stone’s benefit when you cast a Transmutation
+      spell using a spell slot.</p><p><em><strong>Darkvision.</strong></em> The
+      bearer gains &amp;Reference[Darkvision] with a range of 60 feet or
+      increases the range of its Darkvision by 60
+      feet.</p><p><em><strong>Speed.</strong></em> The bearer’s Speed increases
+      by 10 feet.</p><p><em><strong>Resistance.</strong></em> The bearer gains
+      Resistance to Acid, Cold, Fire, Lightning, Poison, or Thunder damage (your
+      choice each time you choose this benefit).</p><section class="secret"
+      id="secret-vTVyJdRjZq4hSZ9a"><p><strong>Foundry Note</strong></p><p>To
+      gain the benefits of this feature, drag the transmuter's stone item to
+      either your own inventory, or have the game master place it on another
+      character's sheet to select the item's benefit(s).</p></section>
+    chat: ''
+  identifier: transmuters-stone
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Transmuter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 800000
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    riders:
+      activity: []
+      effect: []
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472401938
+  modifiedTime: 1774472401938
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdTransmuters'

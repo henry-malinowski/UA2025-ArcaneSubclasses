@@ -1,0 +1,99 @@
+folder: enRMGLXpMJheNlU5
+name: Ancestral Sorcery
+type: subclass
+_id: uasrcAncestralSo
+img: modules/UA2025-ArcaneSubclasses/assets/icons/classes/ancestral.webp
+system:
+  description:
+    value: >-
+      <blockquote><p>Bear the Power of a Spellcasting
+      Lineage</p></blockquote><p>Your innate magic comes from a specific
+      ancestor who wielded such awesome magical power that a fragment of their
+      personality guides you. This ancestor grants you guidance and direction as
+      you explore your innate magical abilities. You might be the ancestor’s
+      sole surviving descendant, a reincarnation who bears an eerie resemblance
+      to your ancestor, or a victim of a curse gained from handling your
+      ancestor’s personal effects.</p>
+    chat: ''
+  identifier: ancestral
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: gyf1abz0ABz1TOnL
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uascrSuperiorSpe
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 6
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: hDjR5GEISYU4qsJu
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uascrAncestorsLo
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uascrVisageofthe
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uascrAncestralSp
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: NgqGNMLJGlF8TFWy
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uascrSteadySpell
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 14
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: 5vNA8IohNOn8siJI
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uascrAncestorsWa
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 18
+      title: Subclass Features
+      hint: ''
+  classIdentifier: sorcerer
+  spellcasting:
+    progression: none
+    preparation:
+      formula: ''
+    ability: ''
+effects: []
+sort: 125000
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471683818
+  modifiedTime: 1774471875679
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uasrcAncestralSo'

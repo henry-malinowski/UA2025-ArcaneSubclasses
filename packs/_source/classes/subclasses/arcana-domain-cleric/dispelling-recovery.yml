@@ -1,0 +1,125 @@
+folder: 6yumGPEfNwqQ8LXg
+name: Dispelling Recovery
+type: feat
+_id: uaclcDispellingR
+img: icons/skills/melee/sword-damaged-broken-purple.webp
+system:
+  activities:
+    RxUprg10DJwajAxe:
+      type: cast
+      _id: RxUprg10DJwajAxe
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        override: true
+        condition: >-
+          Immediately after you cast a spell with a spell slot that restores Hit
+          Points to a creature or ends a condition on a creature
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      range:
+        override: false
+        units: self
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      spell:
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 3
+        properties:
+          - vocal
+          - somatic
+          - material
+        spellbook: false
+        uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDispelMagi
+        ability: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: max(1,@abilities.wis.mod)
+  description:
+    value: >-
+      <p>Immediately after you cast a spell with a spell slot that restores Hit
+      Points to a creature or ends a condition on a creature, you can cast
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDispelMagi]{Dispel
+      Magic} on the creature as a Bonus Action without expending a spell
+      slot.</p><p>You can use this feature a number of times equal to your
+      Wisdom modifier (minimum of once), and you regain all expended uses when
+      you finish a Long Rest.</p>
+    chat: ''
+  identifier: dispelling-recovery
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 6
+    repeatable: false
+    items: []
+  properties:
+    - mgc
+  requirements: Arcana Domain
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    riders:
+      activity: []
+      effect: []
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471907231
+  modifiedTime: 1774471907231
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaclcDispellingR'

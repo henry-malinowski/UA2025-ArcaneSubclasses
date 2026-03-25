@@ -1,0 +1,67 @@
+folder: ruUJ3IBKmm07XVJU
+name: Potent Stone
+type: feat
+_id: uawzdPotentStone
+img: icons/magic/water/projectile-water-ice-orb.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your Transmuter’s Stone is more versatile. When you create your
+      @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraPotentTr]{Transmuter’s
+      Stone}, you can choose up to two benefits. You can choose each option
+      other than Resistance only once. If you choose Resistance twice, you must
+      choose different damage types. You can change either or both benefits when
+      you cast a Transmutation spell using a spell slot.</p><p>In addition, the
+      following are now among your benefit options for Transmuter’s
+      Stone.</p><p><em><strong>Mighty Build.</strong></em> The bearer has
+      &amp;Reference[Advantage] on Strength saving throws. The bearer also
+      counts as one size larger when determining its carrying
+      capacity.</p><p><em><strong>Tremorsense.</strong></em> The bearer gains
+      &amp;Reference[Tremorsense] with a range of 30 feet.</p><section
+      class="secret" id="secret-Dzp7vNAC8bCObnin"><p><strong>Foundry
+      Note</strong></p><p>To gain the benefits of this feature, drag the
+      transmuter's stone item to either your own inventory, or have the
+      gamemaster place it on another character's sheet to select the item's
+      benefit(s).</p></section>
+    chat: ''
+  identifier: potent-stone
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 10
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Transmuter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 300000
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472371059
+  modifiedTime: 1774472371059
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdPotentStone'

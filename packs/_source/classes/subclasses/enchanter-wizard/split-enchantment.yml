@@ -1,0 +1,110 @@
+folder: mt9Ef0iP4qvWN1Jt
+name: Split Enchantment
+type: feat
+_id: uawzdSplitEnchan
+img: icons/magic/nature/plant-undersea-orb-purple.webp
+system:
+  activities:
+    UCFBFR7kW9vP7Uqy:
+      type: utility
+      _id: UCFBFR7kW9vP7Uqy
+      sort: 0
+      activation:
+        type: action
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: max(1,@abilities.int.mod)
+  description:
+    value: >-
+      <p>When you cast an Enchantment spell, such as <em>Charm Person</em>, that
+      can be cast with a higher-level spell slot to target an additional
+      creature, you can increase the spell’s effective level by 1.</p><p>You can
+      use this feature a number of times equal to your Intelligence modifier and
+      regain all expended uses when you finish a Long Rest.</p>
+    chat: ''
+  identifier: split-enchantment
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 10
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Enchanter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472126376
+  modifiedTime: 1774472134932
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdSplitEnchan'

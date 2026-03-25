@@ -1,0 +1,172 @@
+folder: leqfU0wClp52hA4n
+name: Beguiling Shot
+type: feat
+_id: uaAshtBeguiling0
+img: icons/magic/control/mouth-smile-deception-purple.webp
+system:
+  activities:
+    Htrsd0MgeUrh1Cpc:
+      type: save
+      _id: Htrsd0MgeUrh1Cpc
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: When you hit a creature and deal damage to it
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: round
+        concentration: false
+        override: false
+        special: Unti
+        value: '1'
+      effects:
+        - _id: LTkgUu54Vhp8eadp
+          level: {}
+          onSave: false
+      range:
+        override: false
+        units: any
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        parts:
+          - custom:
+              enabled: true
+              formula: 2d@scale.arcane-archer.arcane-shot-die.faces
+            number: null
+            denomination: 0
+            bonus: ''
+            types:
+              - psychic
+            scaling:
+              number: 1
+        onSave: full
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: int
+          formula: ''
+      name: Beguiling Shot
+      img: systems/dnd5e/icons/svg/schools/enchantment.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your ammunition beguiles your target. The creature you hit takes
+      additional Psychic damage equal to [[/damage
+      2d@scale.arcane-archer.arcane-shot-die.faces phychic]]{two rolls of your
+      Arcane Shot Die} and must succeed on a [[/save wis
+      dc=@abilities.int.dc]]{Wisdom saving throw} or have the
+      &amp;Reference[Charmed] condition until the start of your next turn,
+      treating either you or one of your allies within 30 feet of the target
+      (your choice) as the charmer. The Charmed condition ends early if the
+      charmer attacks the target, deals damage to it, or forces it to make a
+      saving throw.</p>
+    chat: ''
+  identifier: beguiling-shot
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: null
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: arcaneShot
+effects:
+  - name: Beguiling Shot
+    img: icons/magic/control/mouth-smile-deception-purple.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtBeguiling0
+    transfer: false
+    _id: LTkgUu54Vhp8eadp
+    type: base
+    system: {}
+    changes: []
+    disabled: false
+    duration:
+      startTime: null
+      combat: null
+      seconds: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    statuses:
+      - charmed
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uaAshtBeguiling0.LTkgUu54Vhp8eadp'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471439590
+  modifiedTime: 1774471939839
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaAshtBeguiling0'

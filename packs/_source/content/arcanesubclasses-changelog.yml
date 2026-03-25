@@ -1,0 +1,118 @@
+name: ArcaneSubclasses Changelog
+_id: uaChangelog00000
+pages:
+  - sort: 100000
+    name: v1.0.0
+    type: text
+    _id: 3q0YVFWj7ayr1UlL
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: <ul><li><p>Initial Commit</p></li></ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!journal.pages!uaChangelog00000.3q0YVFWj7ayr1UlL'
+  - sort: 200000
+    name: v2.0.0
+    type: text
+    _id: JoOqxSW3sG77sn8y
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: >-
+        <ul><li>New subclass art icons</li><li>Module media and compendia cover
+        art</li><li>Now requires dnd5e system &gt;=v5.1.0</li></ul><h3>Updated
+        content of the following subclasses:</h3><ul><li>Arcane Archer
+        (Fighter)</li><li>Tattooed Warrior (Monk)</li><li>Conjurer
+        (Wizard)</li><li>Enchanter (Wizard)</li><li>Necromancer
+        (Wizard)</li><li>Transmuter (Wizard)</li></ul><h3>Improved
+        implementation of:</h3><ul><li>Arcana Domain (Cleric)</li><li>Ancestral
+        Sorcery (Sorcerer)</li><li>Hexblade Patron (Warlock)</li></ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!journal.pages!uaChangelog00000.JoOqxSW3sG77sn8y'
+  - sort: 300000
+    name: v3.0.0
+    type: text
+    _id: mGuFyztuFZw0eVer
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: >-
+        <ul><li><p>Added deterministic uuids (breaking compatibility with
+        v2.0.0)</p></li><li><p>Migrated build system</p></li><li><p>Reorganized
+        compendium folders to new schema</p></li><li><p>Updated banner and
+        compendium pack art</p></li><li><p>Added Journal-based
+        changelog</p></li><li><p>Fixed sources strings</p></li></ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!journal.pages!uaChangelog00000.mGuFyztuFZw0eVer'
+folder: null
+categories: []
+sort: 0
+ownership:
+  default: 0
+flags:
+  core:
+    sheetClass: dnd-players-handbook.PlayersHandbookJournalSheet
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471386626
+  modifiedTime: 1774471386626
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!journal!uaChangelog00000'

@@ -1,0 +1,95 @@
+folder: enRMGLXpMJheNlU5
+name: Tattooed Warrior
+type: subclass
+_id: uamnkTattooedWar
+img: modules/UA2025-ArcaneSubclasses/assets/icons/classes/tattooed-warrior.webp
+system:
+  description:
+    value: >-
+      <blockquote><p>Enhance Martial Arts with Your Magic
+      Tattoos</p></blockquote><p>Drawing from body-marking traditions from
+      across the multiverse, Tattooed Warriors can use arcane power imbued in
+      their magic tattoos. These Monks gain tattoos as they grow in martial
+      prowess and insight. Tattooed Warriors can reshape their tattoos to access
+      a suite of physical and magical effects.</p>
+    chat: ''
+  identifier: tattooed
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: MztRpPzSm8IyiRlA
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uamnkBeastTattoo
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uamnkMagicTattoo
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: ''
+      hint: ''
+    - type: ItemGrant
+      _id: 2seUMfbYJJv9wJId
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uamnkCelestialTa
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 6
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: F9A0XxbP5YHCwQWr
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uamnkNatureTatto
+        optional: false
+        spell: null
+      value: {}
+      level: 11
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: XsZMRiwSMWJAAryF
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uamnkMonsterTatt
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 17
+      title: Subclass Features
+      hint: ''
+  classIdentifier: monk
+  spellcasting:
+    progression: none
+    preparation:
+      formula: ''
+    ability: wis
+effects: []
+sort: 150000
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471772145
+  modifiedTime: 1774472345232
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uamnkTattooedWar'

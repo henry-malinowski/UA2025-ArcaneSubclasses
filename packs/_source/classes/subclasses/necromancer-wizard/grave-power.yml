@@ -1,0 +1,117 @@
+folder: Ob2PwZO5R0Qxi2uA
+name: Grave Power
+type: feat
+_id: uawzdGravePower0
+img: icons/magic/death/weapon-scythe-rune-green.webp
+system:
+  activities:
+    5Fwn6slhJcgmC0F1:
+      type: utility
+      name: Reduce Exhausion
+      _id: 5Fwn6slhJcgmC0F1
+      sort: 0
+      activation:
+        type: shortRest
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: attribute
+            value: '-1'
+            target: '@attributes.exhaustion'
+            scaling: {}
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '1'
+  advancement: []
+  description:
+    value: >-
+      <p>You have discovered more necromantic insights and inscribed them in
+      your spellbook. While holding your spellbook, you gain the following
+      benefits.</p><p><em><strong>Grave Resilience.</strong></em> When you use
+      Arcane Recovery, your &amp;Reference[Exhaustion apply=false] level, if
+      any, decreases by 1.</p><p><em><strong>Overwhelming
+      Necrosis.</strong></em> Damage from your Wizard spells and Wizard features
+      ignores Resistance to Necrotic damage.</p>
+    chat: ''
+  identifier: grave-power
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 6
+  properties:
+    - trait
+  requirements: Necromancer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472219364
+  modifiedTime: 1774472219364
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdGravePower0'

@@ -1,0 +1,108 @@
+folder: rvEqhRaVX1tvgcQd
+name: Curving Shot
+type: feat
+_id: uaftrCurvingShot
+img: icons/skills/ranged/person-archery-bow-attack-orange.webp
+system:
+  activities:
+    kIotZxIbxExHEKbI:
+      type: utility
+      _id: kIotZxIbxExHEKbI
+      sort: 0
+      activation:
+        type: bonus
+        override: false
+        condition: >-
+          Taken immediately after an attack with a weapon with the Ammunition
+          property misses.
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You learn how to direct an errant shot toward a new target. If you make
+      an attack roll with a weapon with the Ammunition property and miss, you
+      can cause the shot to ricochet toward a new target as a Bonus Action
+      immediately after the attack misses. The new target must be a creature you
+      can see within the weapon’s range and within 60 feet of the attack’s
+      original target. Make an attack roll against the new target.</p>
+    chat: ''
+  identifier: curving-shot
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 7
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471948874
+  modifiedTime: 1774471948874
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaftrCurvingShot'

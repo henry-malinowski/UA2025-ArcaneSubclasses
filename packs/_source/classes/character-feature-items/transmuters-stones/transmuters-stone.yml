@@ -1,0 +1,438 @@
+folder: UFDpc5QPXeAOfP7p
+name: Transmuter's Stone
+type: equipment
+_id: uawzdTraStone000
+img: icons/commodities/stone/ore-chunk-purple-brown.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>This item grants proficiency in Constitution saving throws and one of
+      the following benefits.</p><hr /><p><strong>Darkvision.</strong> The
+      bearer gains &amp;Reference[Darkvision] with a range of 60 feet or
+      increases the range of its Darkvision by 60
+      feet.</p><p><strong>Speed.</strong> The bearer’s &amp;Reference[Speed]
+      increases by 10 feet.</p><p><strong>Resistance.</strong> The bearer gains
+      &amp;Reference[Resistance] to Acid, Cold, Fire, Lightning, Poison, or
+      Thunder damage (your choice each time you choose this benefit).</p>
+    chat: ''
+  identifier: transmuters-stone
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  identified: true
+  unidentified:
+    description: ''
+  container: null
+  quantity: 1
+  weight:
+    value: 0
+    units: lb
+  price:
+    value: 0
+    denomination: gp
+  rarity: ''
+  attunement: ''
+  attuned: false
+  equipped: false
+  cover: null
+  armor:
+    value: null
+    magicalBonus: null
+    dex: null
+  proficient: null
+  properties:
+    - foc
+    - mgc
+  strength: null
+  type:
+    value: wondrous
+    baseItem: ''
+  crew:
+    value: []
+effects:
+  - name: 'Transmuter''s Stone: Darkvision'
+    img: icons/magic/perception/eye-ringed-glow-angry-red.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraStone000
+    _id: NyXX1bwZbaQVyFwI
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.senses.darkvision
+        mode: 2
+        value: '60'
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: >-
+        Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuters.ActiveEffect.PsGUOntOhtdsPhPW
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdTraStone000.NyXX1bwZbaQVyFwI'
+  - name: 'Transmuter''s Stone: Durability'
+    img: icons/magic/defensive/armor-shield-barrier-steel.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraStone000
+    _id: sy5zR2Xvg90VKd04
+    type: base
+    system: {}
+    changes:
+      - key: system.abilities.con.proficient
+        mode: 5
+        value: '1'
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: >-
+        Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuters.ActiveEffect.AcCcEqtpTW1ILEwv
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdTraStone000.sy5zR2Xvg90VKd04'
+  - name: 'Transmuter''s Stone: Resistance (Acid)'
+    img: icons/magic/defensive/shield-barrier-flaming-pentagon-green.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraStone000
+    _id: XrpCBYlR5BDyyTbm
+    type: base
+    system: {}
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: acid
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: >-
+        Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuters.ActiveEffect.V3KZ5YVXpwri7sAP
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdTraStone000.XrpCBYlR5BDyyTbm'
+  - name: 'Transmuter''s Stone: Resistance (Cold)'
+    img: icons/magic/air/air-pressure-shield-blue.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraStone000
+    _id: z3RvFKoBK0V3X6Yb
+    type: base
+    system: {}
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: cold
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: >-
+        Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuters.ActiveEffect.bpmhhCdiM6KMG0Ec
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdTraStone000.z3RvFKoBK0V3X6Yb'
+  - name: 'Transmuter''s Stone: Resistance (Fire)'
+    img: icons/magic/defensive/shield-barrier-flaming-diamond-red.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraStone000
+    _id: ZMC8buI32IquviVt
+    type: base
+    system: {}
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: fire
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: >-
+        Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuters.ActiveEffect.gVl5QQwQES9o0DHX
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdTraStone000.ZMC8buI32IquviVt'
+  - name: 'Transmuter''s Stone: Resistance (Lightning)'
+    img: icons/magic/defensive/shield-barrier-flaming-pentagon-blue.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraStone000
+    _id: M37ACQHGMSOM5bZT
+    type: base
+    system: {}
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: lightning
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: >-
+        Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuters.ActiveEffect.NCrPaznZSDhVQYK9
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdTraStone000.M37ACQHGMSOM5bZT'
+  - name: 'Transmuter''s Stone: Resistance (Poison)'
+    img: icons/magic/death/skull-poison-green.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraStone000
+    _id: j5G5aEGsbmctDeZK
+    type: base
+    system: {}
+    changes: []
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: >-
+        Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuters.ActiveEffect.iXUWYJKyRMa2QCla
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdTraStone000.j5G5aEGsbmctDeZK'
+  - name: 'Transmuter''s Stone: Resistance (Thunder)'
+    img: icons/magic/defensive/shield-barrier-flaming-pentagon-teal.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraStone000
+    _id: XDIGXOYjNRRPf9Hy
+    type: base
+    system: {}
+    changes:
+      - key: system.traits.dr.value
+        mode: 2
+        value: thunder
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: >-
+        Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuters.ActiveEffect.nBtg7ZQPo1vQMyb9
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdTraStone000.XDIGXOYjNRRPf9Hy'
+  - name: 'Transmuter''s Stone: Speed'
+    img: icons/skills/movement/figure-running-gray.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTraStone000
+    _id: 4Rega80zIe7v0qp4
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.movement.walk
+        mode: 2
+        value: '10'
+        priority: null
+      - key: system.attributes.movement.burrow
+        mode: 2
+        value: '10'
+        priority: null
+      - key: system.attributes.movement.climb
+        mode: 2
+        value: '10'
+        priority: null
+      - key: system.attributes.movement.fly
+        mode: 2
+        value: '10'
+        priority: null
+      - key: system.attributes.movement.swim
+        mode: 2
+        value: '10'
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: >-
+        Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuters.ActiveEffect.ot5pL0qYIOwOD85T
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdTraStone000.4Rega80zIe7v0qp4'
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471667840
+  modifiedTime: 1774472402075
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdTraStone000'

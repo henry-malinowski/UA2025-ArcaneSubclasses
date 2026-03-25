@@ -1,0 +1,116 @@
+folder: rvEqhRaVX1tvgcQd
+name: Arcane Burst
+type: feat
+_id: uaftrArcaneBurst
+img: icons/magic/fire/barrier-wall-flame-ring-blue.webp
+system:
+  activities:
+    DWA8xzyItv7Nu4Mr:
+      type: save
+      _id: DWA8xzyItv7Nu4Mr
+      sort: 0
+      activation:
+        type: ''
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: When you use Indomitable
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: radius
+          size: '10'
+          count: ''
+        affects:
+          choice: true
+          type: creature
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - str
+        dc:
+          calculation: int
+          formula: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You can push creatures away from you with your arcane mastery. When you
+      use
+      @UUID[Compendium.dnd-players-handbook.classes.Item.phbftrIndomitabl]{Indomitable},
+      each creature of your choice in a 10-foot Emanation originating from you
+      must succeed on a [[/save str dc=@abilities.int.dc]]{Strength saving
+      throw} against your Arcane Shot DC or be pushed up to 20 feet straight
+      away from you.</p>
+    chat: ''
+  identifier: arcane-burst
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 15
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471933601
+  modifiedTime: 1774471933601
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaftrArcaneBurst'

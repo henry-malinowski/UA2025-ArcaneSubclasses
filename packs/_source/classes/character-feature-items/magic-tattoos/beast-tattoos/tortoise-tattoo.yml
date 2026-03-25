@@ -1,0 +1,112 @@
+folder: sF8vjJX53gna5fsd
+name: Tortoise Tattoo
+type: feat
+_id: uaTattooTortoise
+img: icons/creatures/reptiles/turtle-shell-glowing-green.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You know the
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSparetheDy]{Spare
+      the Dying} cantrip. When you expend 1 Focus Point to use Patient Defense,
+      you have a +1 bonus to AC until the start of your next turn.</p>
+    chat: ''
+  identifier: tortoise-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: 96JOXbA9jCXsVrKU
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplSparetheDy
+        optional: false
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      value: {}
+      level: 0
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: magicTattoos
+effects:
+  - name: Tortoise Tattoo
+    img: icons/creatures/reptiles/turtle-shell-glowing-green.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooTortoise
+    _id: LCOQwhhTEhdjNWqT
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.ac.bonus
+        mode: 2
+        value: '1'
+        priority: null
+    disabled: true
+    duration:
+      startTime: null
+      combat: null
+      seconds: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uaTattooTortoise.LCOQwhhTEhdjNWqT'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471558252
+  modifiedTime: 1774471558372
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaTattooTortoise'

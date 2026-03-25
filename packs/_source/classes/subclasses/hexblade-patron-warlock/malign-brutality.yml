@@ -1,0 +1,63 @@
+folder: 7Fg2bmqjqPI3EXTf
+name: Malign Brutality
+type: feat
+_id: uawlkMalignBruta
+img: icons/magic/death/skull-energy-light-purple.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your patron’s might furthers your bloodthirst, granting you the
+      following benefits.</p><p><strong>Harrowing Hex</strong>. After you cast a
+      level 1+ spell that has a casting time of an action, you can make one
+      attack with a weapon as a &amp;Reference[Bonus
+      Action].</p><p><strong>Hindering Curse.</strong> When you hit the target
+      cursed by your
+      @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkHexbladesCu]{Hexblade’s
+      Curse} with an attack roll, the target has &amp;Reference[Disadvantage] on
+      the next saving throw it makes before the start of your next
+      turn.</p><p><strong>Inescapable Hex.</strong> When the target of your
+      @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkHexbladesCu]{Hexblade’s
+      Curse} ends its turn 30 feet or further from you, you can move up to your
+      &amp;Reference[Speed] straight toward the target.</p>
+    chat: ''
+  identifier: malign-brutality
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 6
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Hexblade Patron
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472183420
+  modifiedTime: 1774472183420
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawlkMalignBruta'

@@ -1,0 +1,179 @@
+folder: 6yumGPEfNwqQ8LXg
+name: Modify Magic
+type: feat
+_id: uaclcModifyMagic
+img: icons/magic/control/silhouette-hold-beam-blue.webp
+system:
+  activities:
+    lMWpuZRJfxmZDz54:
+      type: heal
+      _id: lMWpuZRJfxmZDz54
+      sort: 0
+      activation:
+        type: castASpell
+        value: null
+        override: false
+        condition: When you cast a spell
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.dnd-players-handbook.classes.Item.phbclcChannelDiv
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: any
+        special: ''
+        value: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      healing:
+        number: 2
+        denomination: 8
+        types:
+          - temphp
+        custom:
+          enabled: false
+        scaling:
+          number: 1
+        bonus: '@classes.cleric.levels'
+      name: Fortifying Spell
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    aioDNFOMlNiuBGz2:
+      type: utility
+      _id: aioDNFOMlNiuBGz2
+      sort: 0
+      activation:
+        type: castASpell
+        value: null
+        override: false
+        condition: When you cast a spell that forces a creature to make a saving throw
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.dnd-players-handbook.classes.Item.phbclcChannelDiv
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: Saving throw penalty
+        formula: 1d6
+      name: Tenacious Spell
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You can use your
+      @UUID[Compendium.dnd-players-handbook.classes.Item.phbclcChannelDiv]{Channel
+      Divinity} to alter your spells as you cast them. When you cast a spell,
+      you can expend one use of your Channel Divinity and change the spell in
+      one of the following ways (no action required).</p><p><strong>Fortifying
+      Spell.</strong> One target of the spell gains a number of Temporary Hit
+      Points equal to [[/heal 2d8+@classes.cleric.levels temphp]]{2d8 plus your
+      Cleric level}.</p><p><strong>Tenacious Spell.</strong> When you cast a
+      spell that forces a creature to make a saving throw, choose one target of
+      the spell you can see. Roll [[/r 1d6]] and apply the number rolled as a
+      penalty to the target’s saving throw.</p>
+    chat: ''
+  identifier: modify-magic
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcana Domain
+  type:
+    value: class
+    subtype: channelDivinity
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471915290
+  modifiedTime: 1774471915290
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaclcModifyMagic'

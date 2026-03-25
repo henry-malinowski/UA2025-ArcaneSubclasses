@@ -1,0 +1,77 @@
+folder: sF8vjJX53gna5fsd
+name: Crane Tattoo
+type: feat
+_id: uaTattooCrane000
+img: icons/creatures/birds/birds-flock-fly-yellow.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You know the
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplGuidance00]{Guidance}
+      cantrip. When you miss a creature with an attack granted by your
+      @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkMonksFocus]{Flurry
+      of Blows}, you have &amp;Reference[Advantage] on your next attack roll
+      against that creature before the end of your next turn.</p>
+    chat: ''
+  identifier: crane-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: O1Zv2GgdfuiOVmM2
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplGuidance00
+        optional: false
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      value: {}
+      level: 0
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: magicTattoos
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471542364
+  modifiedTime: 1774471542364
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaTattooCrane000'

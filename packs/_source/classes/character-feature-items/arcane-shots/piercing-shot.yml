@@ -1,0 +1,134 @@
+folder: leqfU0wClp52hA4n
+name: Piercing Shot
+type: feat
+_id: uaAshtPiercing00
+img: icons/skills/ranged/projectile-spiral-gray.webp
+system:
+  activities:
+    MBl26NhVmnAhIlMB:
+      type: save
+      _id: MBl26NhVmnAhIlMB
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: >-
+          When you would make a ranged attack using a weapon with the Ammunition
+          property
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: line
+          size: '30'
+          width: '5'
+          count: ''
+        affects:
+          choice: false
+          type: creature
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        parts:
+          - custom:
+              enabled: true
+              formula: 2d@scale.arcane-archer.arcane-shot-die.faces
+            number: null
+            denomination: 0
+            bonus: ''
+            types:
+              - piercing
+            scaling:
+              number: 1
+        onSave: half
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: int
+          formula: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You give your ammunition an ethereal quality. When you use this option,
+      you don’t make an attack roll for the attack. Instead, the ammunition
+      shoots forward in a 30-foot Line that is 1 foot wide, originating from
+      you, then vanishes. The Line ignores cover, as the ammunition phases
+      through solid objects. Each creature in the Line must make a Dexterity
+      saving throw. On a failed save, a creature takes damage as if it were hit
+      plus additional Piercing damage equal to two rolls of your Arcane Shot
+      Die. On a successful save, a creature takes half as much damage.</p>
+    chat: ''
+  identifier: piercing-shot
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: null
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: arcaneShot
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471473137
+  modifiedTime: 1774471939839
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaAshtPiercing00'

@@ -1,0 +1,118 @@
+folder: ruUJ3IBKmm07XVJU
+name: Empowered Transmutation
+type: feat
+_id: uawzdEmpoweredTr
+img: icons/magic/control/hypnosis-mesmerism-watch.webp
+system:
+  activities:
+    jq6P6O3cFPL5f9mP:
+      type: utility
+      _id: jq6P6O3cFPL5f9mP
+      sort: 0
+      activation:
+        type: action
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: max(1,@abilities.int.mod)
+  description:
+    value: >-
+      <p>When you cast a Transmutation spell that doesn’t deal damage, such as
+      <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFly0000000]{Fly}</em>
+      or
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMagicWeapo]{Magical
+      Weapon}, using a spell slot, you can treat the spell as if it were cast
+      using a spell slot 1 level above the slot expended.</p><p>You can use this
+      feature a number of times equal to your Intelligence modifier (minimum of
+      once), and you regain all expended uses when you finish a Long Rest.</p>
+    chat: ''
+  identifier: empowered-transmutation
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 6
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Transmuter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 600000
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    riders:
+      activity: []
+      effect: []
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472358044
+  modifiedTime: 1774472358044
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdEmpoweredTr'

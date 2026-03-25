@@ -1,0 +1,159 @@
+folder: 7Fg2bmqjqPI3EXTf
+name: Hexblade Spells
+type: feat
+_id: uawlkHexbladeSpe
+img: icons/magic/unholy/hands-cloud-light-pink.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement:
+    - type: ItemGrant
+      _id: DcgMFlSPnCrcvA7b
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplArcaneVigo
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplHex0000000
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplShield0000
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplWrathfulSm
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          method: pact
+          prepared: 2
+      value: {}
+      level: 3
+      title: Warlock Level 3
+      hint: ''
+    - type: ItemGrant
+      _id: znZxmOyFGHC8lAix
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplBestowCurs
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplConjureBar
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          method: pact
+          prepared: 2
+      value: {}
+      level: 5
+      title: Warlock Level 5
+      hint: ''
+    - type: ItemGrant
+      _id: 3RAYH4K9LApDDjNf
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplFreedomofM
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplStaggering
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          method: pact
+          prepared: 2
+      value: {}
+      level: 7
+      title: Warlock Level 7
+      hint: ''
+    - type: ItemGrant
+      _id: 9fds3jmvrzgLCCBI
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplAnimateObj
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplSteelWindS
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          method: pact
+          prepared: 2
+      value: {}
+      level: 9
+      title: Warlock Level 9
+      hint: ''
+  description:
+    value: >-
+      <p>The magic of your patron ensures you always have certain spells ready;
+      when you reach a Warlock level specified in the Hexblade Spells table, you
+      thereafter always have the listed spells
+      prepared.</p><table><caption>Hexblade
+      Spells</caption><thead><tr><td>Warlock
+      Level</td><td>Spells</td></tr></thead><tbody><tr><td>3</td><td>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplArcaneVigo]{Arcane
+      Vigor},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHex0000000]{Hex},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplShield0000]{Shield},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplWrathfulSm]{Wrathful
+      Smite}</td></tr><tr><td>5</td><td>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplBestowCurs]{Bestow
+      Curse},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplConjureBar]{Conjure
+      Barrage}</td></tr><tr><td>7</td><td>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFreedomofM]{Freedom
+      of Movement},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplStaggering]{Staggering
+      Smite}</td></tr><tr><td>9</td><td>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplAnimateObj]{Animate
+      Objects},
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSteelWindS]{Steel
+      Wind Strike}</td></tr></tbody></table><section class="secret"
+      id="secret-UtRaj9TxBVIgeYVi"><p><strong>Foundry Note</strong></p><p>As you
+      level up these spells will be granted to you automatically.</p></section>
+    chat: ''
+  identifier: hexblade-spells
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+  properties: []
+  requirements: Hexblade Patron
+  type:
+    value: ''
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472166141
+  modifiedTime: 1774472166141
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawlkHexbladeSpe'

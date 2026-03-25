@@ -1,0 +1,58 @@
+folder: ruUJ3IBKmm07XVJU
+name: Transmutation Savant
+type: feat
+_id: uawzdSavantTrans
+img: icons/sundries/books/book-backed-silver-gold.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Choose two Wizard spells from the
+      @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz#transmutation]{Transmutation
+      school} (change the Grouping mode to "School" for easier selection), each
+      of which must be no higher than level 2, and add them to your spellbook
+      for free.</p><p>In addition, whenever you gain access to a new level of
+      spell slots in this class, you can add one Wizard spell from the
+      Transmutation school to your spellbook for free. The chosen spell must be
+      of a level for which you have spell slots.</p>
+    chat: ''
+  identifier: transmutation-savant
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Transmuter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 400000
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472394479
+  modifiedTime: 1774472394479
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdSavantTrans'

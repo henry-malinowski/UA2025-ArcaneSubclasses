@@ -1,0 +1,157 @@
+folder: ruUJ3IBKmm07XVJU
+name: Wonderous Alteration
+type: feat
+_id: uawzdWonderousAl
+img: icons/skills/trades/academics-astronomy-navigation-purple.webp
+system:
+  activities:
+    ChrDHIRNCO4aoYQD:
+      type: attack
+      name: Natural Weapons (Attack)
+      activation:
+        type: action
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: false
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: true
+      effects: []
+      range:
+        override: true
+        units: ft
+        special: ''
+        value: '5'
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      sort: 0
+      attack:
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: unarmed
+        ability: spellcasting
+        bonus: ''
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts:
+          - custom:
+              enabled: false
+              formula: ''
+            number: 2
+            denomination: 6
+            bonus: '@mod'
+            types:
+              - bludgeoning
+              - slashing
+              - piercing
+            scaling:
+              number: 1
+      _id: ChrDHIRNCO4aoYQD
+      img: icons/creatures/abilities/fang-tooth-blood-red.webp
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You always have the
+      <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplAlterSelf0]{Alter
+      Self}</em> spell prepared and can cast it once without expending a spell
+      slot. You regain the ability to cast it in this way when you finish a Long
+      Rest.</p><p>While under the effects of Alter Self, you gain an additional
+      benefit for each of its options.</p><p><em><strong>Aquatic
+      Adaptation.</strong></em> While underwater, you can take the Dash action
+      as a Bonus Action.</p><p><em><strong>Change Appearance.</strong></em> You
+      have Advantage on Charisma (Deception) checks.</p><p><em><strong>Natural
+      Weapons.</strong></em> The damage of your new growth increases to
+      [[/damage 2d6 type=bludgeoning|piercing|slashing]]{2d6 damage} of the type
+      associated with the growth. You also have Advantage on Constitution saving
+      throws to maintain Concentration.</p>
+    chat: ''
+  identifier: wonderous-alteration
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: HTXYuR7IWxBXdFKN
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplAlterSelf0
+        optional: false
+        spell:
+          ability:
+            - int
+          method: spell
+          uses:
+            max: '1'
+            per: lr
+            requireSlot: false
+          prepared: 2
+      value: {}
+      level: 0
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Transmuter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 700000
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472411111
+  modifiedTime: 1774472411111
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdWonderousAl'

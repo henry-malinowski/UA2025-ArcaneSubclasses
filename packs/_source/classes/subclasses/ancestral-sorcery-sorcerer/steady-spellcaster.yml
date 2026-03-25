@@ -1,0 +1,52 @@
+folder: 7RsWeF4Wijwb6wpQ
+name: Steady Spellcaster
+type: feat
+_id: uascrSteadySpell
+img: icons/magic/control/debuff-chains-orb-movement-blue.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your deep connection with your ancestor steadies you. Taking damage
+      can’t break your &amp;Reference[Concentration] on Sorcerer spells.</p>
+    chat: ''
+  identifier: steady-spellcaster
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 14
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Ancestral Sorcery
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471861415
+  modifiedTime: 1774471861415
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uascrSteadySpell'

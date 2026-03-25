@@ -1,0 +1,171 @@
+folder: leqfU0wClp52hA4n
+name: Enfeebling Shot
+type: feat
+_id: uaAshtEnfeebling
+img: icons/magic/unholy/hand-claw-fire-green.webp
+system:
+  activities:
+    LoDNnzMppYFce4TS:
+      type: save
+      _id: LoDNnzMppYFce4TS
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: When you hit a creature and deal damage to it
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: round
+        concentration: false
+        override: false
+        value: ''
+      effects:
+        - _id: 7UWBSLxX3q02avmc
+          level: {}
+          onSave: false
+      range:
+        override: false
+        units: any
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        parts:
+          - custom:
+              enabled: true
+              formula: 2d@scale.arcane-archer.arcane-shot-die.faces
+            number: null
+            denomination: 0
+            bonus: ''
+            types:
+              - necrotic
+            scaling:
+              number: 1
+        onSave: full
+      save:
+        ability:
+          - con
+        dc:
+          calculation: int
+          formula: ''
+      name: Enfeebling Shot
+      img: systems/dnd5e/icons/svg/statuses/stunned.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your ammunition saps your target’s strength. The creature you hit takes
+      additional Necrotic damage equal to [[/damage
+      2d@scale.arcane-archer.arcane-shot-die.faces necrotic]]{two rolls of your
+      Arcane Shot Die}. The target must also succeed on a Constitution saving
+      throw or have the &amp;Reference[Poisoned] condition until the end of its
+      next turn. Whenever a target Poisoned in this way hits with an attack
+      roll, it subtracts an amount equal to one roll of your Arcane Shot Die
+      from the total damage of that attack.</p>
+    chat: ''
+  identifier: enfeebling-shot
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: null
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: arcaneShot
+effects:
+  - name: Enfeebling Shot
+    img: icons/magic/unholy/hand-claw-fire-green.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtEnfeebling
+    transfer: false
+    _id: 7UWBSLxX3q02avmc
+    type: base
+    system: {}
+    changes: []
+    disabled: false
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: 1
+      turns: null
+      startRound: null
+      startTurn: null
+    description: >-
+      <p>Target subtracts 1 roll of the Arcane Shot die from the damage of
+      attacks that hit.</p>
+    tint: '#ffffff'
+    statuses:
+      - poisoned
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uaAshtEnfeebling.7UWBSLxX3q02avmc'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471456909
+  modifiedTime: 1774471939839
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaAshtEnfeebling'

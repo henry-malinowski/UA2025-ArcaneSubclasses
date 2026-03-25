@@ -1,0 +1,185 @@
+folder: 6yumGPEfNwqQ8LXg
+name: Arcane Initiate
+type: feat
+_id: uaclcArcaneIniti
+img: icons/magic/symbols/chevron-elipse-circle-blue.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You gain the following benefits.</p><p><strong>Arcane
+      Knowledge.</strong> You gain proficiency in the Arcana skill if you don’t
+      have it already. You also gain Expertise in the Arcana
+      skill.</p><p><strong>Cantrips.</strong> You learn two Wizard cantrips of
+      your choice. Whenever you gain a Cleric level, you can replace one of
+      these cantrips with another Wizard cantrip.</p><section
+      id="secret-x7TVSxRamzm2M4PI" class="secret"><p><span
+      style="font-family:'Roboto Condensed', sans-serif"><strong
+      style="box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:var(--color-scrollbar)
+      var(--color-scrollbar-track)">Foundry Note</strong></span></p><p
+      style="box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:var(--color-scrollbar)
+      var(--color-scrollbar-track);margin:0.5em 0px;color:rgb(207, 210,
+      218);font-family:'Roboto Condensed',
+      sans-serif;font-size:13px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;text-align:start"><span
+      style="font-family:'Roboto Condensed', sans-serif">Arcane Knowledge is
+      automatically granted on level up. You will be prompted for these cantrip
+      choices while leveling up.</span></p></section>
+    chat: ''
+  identifier: arcane-initiate
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemChoice
+      title: Cantrips
+      _id: fIOhTBEWfsmrUqyY
+      configuration:
+        allowDrops: true
+        choices:
+          '3':
+            count: 2
+            replacement: true
+          '4':
+            count: null
+            replacement: true
+          '5':
+            count: null
+            replacement: true
+          '6':
+            count: null
+            replacement: true
+          '7':
+            count: null
+            replacement: true
+          '8':
+            count: null
+            replacement: true
+          '9':
+            count: null
+            replacement: true
+          '10':
+            count: null
+            replacement: true
+          '11':
+            count: null
+            replacement: true
+          '12':
+            count: null
+            replacement: true
+          '13':
+            count: null
+            replacement: true
+          '14':
+            count: null
+            replacement: true
+          '15':
+            count: null
+            replacement: true
+          '16':
+            count: null
+            replacement: true
+          '17':
+            count: null
+            replacement: true
+          '18':
+            count: null
+            replacement: true
+          '19':
+            count: null
+            replacement: true
+          '20':
+            count: null
+            replacement: true
+        pool:
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplAcidSplash
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplBladeWard0
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDancingLig
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplElementali
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplFriends000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplLight00000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMageHand00
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMending000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMessage000
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMindSliver
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMinorIllus
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplPoisonSpra
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplRayofFrost
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplShockingGr
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplThundercla
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTolltheDea
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplTrueStrike
+        restriction:
+          list:
+            - class:wizard
+          level: '0'
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+        type: spell
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        You learn two Wizard cantrips of your choice. Whenever you gain a Cleric
+        level, you can replace one of these cantrips with another Wizard
+        cantrip.
+      icon: icons/magic/symbols/chevron-elipse-circle-blue.webp
+    - type: Trait
+      title: Arcane Knowledge
+      _id: snzEtGwCL5P6xpJc
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - skills:arc
+        mode: forcedExpertise
+      level: 3
+      hint: >-
+        You gain proficiency in the Arcana skill if you don’t have it already.
+        You also gain Expertise in the Arcana skill.
+      value: {}
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Arcana Domain
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471890803
+  modifiedTime: 1774471890803
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaclcArcaneIniti'

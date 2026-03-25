@@ -1,0 +1,84 @@
+folder: n2WONV1GYmCgB7wK
+name: Monster Tattoo
+type: feat
+_id: uamnkMonsterTatt
+img: icons/creatures/magical/spirit-undead-ghost-tan-teal.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You gain a magic tattoo depicting a supernatural creature. Choose a
+      tattoo from the following
+      options.</p><ul><li><p>@UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooBeholder]{Beholder
+      Tattoo}</p></li><li><p>@UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooChromati]{Chromatic
+      Dragon
+      Tattoo}</p></li><li><p>@UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooDisplace]{Displacer
+      Beast
+      Tattoo}</p></li><li><p>@UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooTroll000]{Troll
+      Tattoo}</p></li></ul>
+    chat: ''
+  identifier: monster-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemChoice
+      _id: AI5NC5CCPAqhMxrx
+      configuration:
+        allowDrops: false
+        choices:
+          '17':
+            count: 1
+            replacement: false
+        pool:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooBeholder
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooChromati
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooDisplace
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooTroll000
+        restriction:
+          list: []
+          type: class
+          subtype: magicTattoos
+        spell: null
+        type: feat
+      value:
+        added: {}
+        replaced: {}
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 17
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472337019
+  modifiedTime: 1774472337019
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uamnkMonsterTatt'

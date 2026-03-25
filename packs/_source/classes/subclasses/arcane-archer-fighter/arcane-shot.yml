@@ -1,0 +1,173 @@
+folder: rvEqhRaVX1tvgcQd
+name: Arcane Shot
+type: feat
+_id: uaftrArcaneShot0
+img: icons/weapons/ammunition/arrowhead-glowing-blue.webp
+system:
+  activities:
+    AReEFwuA9Z4u1WYZ:
+      type: utility
+      _id: AReEFwuA9Z4u1WYZ
+      sort: 0
+      activation:
+        type: ''
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: Roll Arcane Shot die
+        formula: '@scale.arcane-archer.arcane-shot-die.die'
+      name: Roll Arcane Shot die
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+      - period: sr
+        type: recoverAll
+    max: max(1,@abilities.int.mod)
+  description:
+    value: >-
+      <p>You learn to unleash special magical effects with your
+      shots.</p><p><em><strong>Arcane Shot Options.</strong></em> You learn two
+      Arcane Shot options of your choice from the “Arcane Shot Options” section
+      later in this subclass’s description.</p><p>You learn an additional Arcane
+      Shot option of your choice when you reach Fighter levels 7, 10, 15, and
+      18. Each time you learn a new Arcane Shot option, you can also replace one
+      option you know with a different one.</p><p><em><strong>Using Arcane
+      Shot.</strong></em> Once per turn when you make a ranged attack using a
+      weapon with the Ammunition property, you can apply one of your Arcane Shot
+      options to that attack. You decide to use the option when you hit a
+      creature and deal damage to it unless the option doesn’t involve an attack
+      roll.</p><p>You can use this feature a number of times equal to your
+      Intelligence modifier (minimum of once). You regain all expended uses when
+      you finish a Short or Long Rest.</p><p><em><strong>Arcane Shot
+      Die.</strong></em> Arcane Shot options refer to your Arcane Shot Die. Your
+      Arcane Shot Die is a d6.</p><p><em><strong>Saving Throws.</strong></em> If
+      an Arcane Shot option requires a saving throw, the DC equals 8 plus your
+      Intelligence modifier and Proficiency Bonus.</p><p><em><strong>At Higher
+      Levels.</strong></em> Your Arcane Shot Die changes when you reach certain
+      Fighter levels. The die becomes a d8 at level 10, a d10 at level 15, and a
+      d12 at level 18.</p><section class="secret"
+      id="secret-I9rzqs21RoTtf9Ef"><p><strong>Foundry Note</strong></p><p>Your
+      Arcane Shot Die automatically scales at Fighter levels 10, 15, and
+      18.</p></section>
+    chat: ''
+  identifier: arcane-shot
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemChoice
+      _id: rIvejgbxEyLtsrWe
+      configuration:
+        allowDrops: false
+        choices:
+          '3':
+            count: 2
+            replacement: false
+          '7':
+            count: 1
+            replacement: true
+          '10':
+            count: 1
+            replacement: true
+          '15':
+            count: 1
+            replacement: true
+          '18':
+            count: 1
+            replacement: true
+        pool:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtBanishing0
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtBeguiling0
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtBursting00
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtEnfeebling
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtGrasping00
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtPiercing00
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtSeeking000
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtShadow0000
+        spell: null
+        type: feat
+        restriction:
+          type: class
+          subtype: arcaneShot
+          list: []
+      value:
+        added: {}
+        replaced: {}
+      title: Arcane Shot Options
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    riders:
+      activity: []
+      effect: []
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471939702
+  modifiedTime: 1774471939702
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaftrArcaneShot0'

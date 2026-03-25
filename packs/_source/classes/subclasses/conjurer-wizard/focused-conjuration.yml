@@ -1,0 +1,53 @@
+folder: qNPbqQvQZqEX9v8r
+name: Focused Conjuration
+type: feat
+_id: uawzdFocusedConj
+img: icons/magic/defensive/barrier-shield-dome-deflect-blue.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Taking damage can’t break your &amp;Reference[Concentration] on
+      Conjuration spells.</p>
+    chat: ''
+  identifier: focused-conjuration
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 10
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Conjurer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472049843
+  modifiedTime: 1774472049843
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdFocusedConj'

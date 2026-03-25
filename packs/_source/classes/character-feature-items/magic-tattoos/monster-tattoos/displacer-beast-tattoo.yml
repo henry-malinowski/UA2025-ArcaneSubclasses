@@ -1,0 +1,113 @@
+folder: GEQGVwgZCrX4bkry
+name: Displacer Beast Tattoo
+type: feat
+_id: uaTattooDisplace
+img: icons/creatures/abilities/cougar-pounce-stalk-black.webp
+system:
+  activities:
+    pCod7sBegTdrDmPI:
+      type: cast
+      _id: pCod7sBegTdrDmPI
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: true
+        condition: >-
+          As apart of the Bonus Action used for Flurry of Blows or Step of the
+          Wind
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.dnd-players-handbook.classes.Item.phbmnkMonksFocus
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      range:
+        override: false
+        units: self
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      spell:
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 2
+        properties: []
+        spellbook: false
+        uuid: Compendium.dnd-players-handbook.spells.Item.phbsplMirrorImag
+        ability: wis
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>When you expend a Focus Point to use
+      @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkMonksFocus]{Flurry
+      of Blows or Step of the Wind}, you can expend 1 Focus Point to cast
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMirrorImag]{Mirror
+      Image} immediately as part of that Bonus Action.</p>
+    chat: ''
+  identifier: displacer-beast-tattoo
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 17
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: magicTattoos
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471609583
+  modifiedTime: 1774471609583
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaTattooDisplace'

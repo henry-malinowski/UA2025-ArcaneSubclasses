@@ -1,0 +1,58 @@
+folder: mt9Ef0iP4qvWN1Jt
+name: Enchantment Savant
+type: feat
+_id: uawzdEnchantSava
+img: icons/magic/control/buff-flight-wings-purple.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Choose two Wizard spells from the
+      @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz#enchantment]{Enchantment
+      school} (change the Grouping mode to "School" for easier selection), each
+      of which must be no higher than level 2, and add them to your spellbook
+      for free.</p><p>In addition, whenever you gain access to a new level of
+      spell slots in this class, you can add one Wizard spell from the
+      Enchantment school to your spellbook for free. The chosen spell must be of
+      a level for which you have spell slots.</p>
+    chat: ''
+  identifier: enchantment-savant
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Enchanter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472098074
+  modifiedTime: 1774472098074
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdEnchantSava'

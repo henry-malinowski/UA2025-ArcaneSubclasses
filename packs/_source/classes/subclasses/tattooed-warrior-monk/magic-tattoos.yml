@@ -1,0 +1,67 @@
+folder: n2WONV1GYmCgB7wK
+name: Magic Tattoos
+type: feat
+_id: uamnkMagicTattoo
+img: icons/magic/lightning/fist-unarmed-strike-blue.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You gain the magic tattoos described by other features of this
+      subclass. The tattoos appear on your body wherever you wish. Damage or
+      injury doesn’t impair your magic tattoos’ function. A magic tattoo can
+      look like a brand, scarification, a birthmark, patterns of scales, or any
+      other cosmetic alteration.</p><p>If a tattoo’s effect requires a saving
+      throw, the DC equals 8 plus your Wisdom modifier plus your Proficiency
+      Bonus. Your spellcasting ability for spells granted by a tattoo is
+      Wisdom.</p><p>Whenever you finish a Long Rest, you can reshape one of your
+      magic tattoos, changing the option you chose from one list to another
+      option on the same list.</p><section class="secret"
+      id="secret-FqDRDFwwZ5gs5UYo"><p><strong>Foundry Note</strong></p><p>You
+      may switch 1 Tattoo at the end of a Long Rest in the following way. Click
+      the kebab icon on the right side of the character sheet for the type of
+      Tattoo you wish to change and then click "Edit". Switch to the Advancement
+      tab. Click the gear icon in the Level X section.</p></section>
+    chat: ''
+  identifier: magic-tattoos
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties:
+    - mgc
+    - trait
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472327890
+  modifiedTime: 1774472327890
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uamnkMagicTattoo'

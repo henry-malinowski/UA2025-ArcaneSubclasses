@@ -1,0 +1,124 @@
+folder: leqfU0wClp52hA4n
+name: Bursting Shot
+type: feat
+_id: uaAshtBursting00
+img: icons/magic/air/wind-tornado-funnel-damage-blue.webp
+system:
+  activities:
+    SJyHKatwxAof27Zr:
+      type: damage
+      _id: SJyHKatwxAof27Zr
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: Immediately after you deal damage to a creature...
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: any
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: radius
+          size: '10'
+          count: ''
+        affects:
+          choice: false
+          type: creature
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        critical:
+          allow: false
+        parts:
+          - custom:
+              enabled: true
+              formula: 2d@scale.arcane-archer.arcane-shot-die.faces
+            number: null
+            denomination: 0
+            bonus: ''
+            types:
+              - force
+            scaling:
+              number: 1
+      name: Bursting Shot
+      img: systems/dnd5e/icons/svg/damage/force.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You imbue your ammunition with explosive force energy. Immediately
+      after you deal damage to the creature, your target and each creature
+      within a 10-foot Emanation originating from the target takes Force damage
+      equal to [[/damage 2d@scale.arcane-archer.arcane-shot-die.faces
+      force]]{two rolls of your Arcane Shot Die}.</p>
+    chat: ''
+  identifier: bursting-shot
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: null
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: arcaneShot
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471449673
+  modifiedTime: 1774471939839
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaAshtBursting00'

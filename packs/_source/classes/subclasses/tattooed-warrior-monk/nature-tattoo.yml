@@ -1,0 +1,77 @@
+folder: n2WONV1GYmCgB7wK
+name: Nature Tattoo
+type: feat
+_id: uamnkNatureTatto
+img: icons/magic/nature/leaf-juggle-humanoid-green.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You gain an additional magic tattoo depicting a natural feature. Choose
+      a tattoo from the following
+      options.</p><ul><li><p>@UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooSeaStorm]{Sea
+      Storm}</p></li><li><p>@UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooVolcano0]{Volcano}</p></li></ul>
+    chat: ''
+  identifier: nature-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemChoice
+      _id: fLqd3VmRhQz2AZmH
+      configuration:
+        allowDrops: false
+        choices:
+          '11':
+            count: 1
+            replacement: false
+        pool:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooSeaStorm
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooVolcano0
+        restriction:
+          list: []
+          type: class
+          subtype: magicTattoos
+        spell: null
+        type: feat
+      value:
+        added: {}
+        replaced: {}
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 11
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472345112
+  modifiedTime: 1774472345112
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uamnkNatureTatto'

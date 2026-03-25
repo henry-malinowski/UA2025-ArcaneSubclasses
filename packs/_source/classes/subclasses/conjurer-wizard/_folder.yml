@@ -1,0 +1,19 @@
+name: Conjurer (Wizard)
+sorting: a
+folder: enRMGLXpMJheNlU5
+type: Item
+_id: qNPbqQvQZqEX9v8r
+description: ''
+sort: 600000
+color: null
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 4.4.2
+  createdTime: null
+  modifiedTime: 1774466299630
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!folders!qNPbqQvQZqEX9v8r'

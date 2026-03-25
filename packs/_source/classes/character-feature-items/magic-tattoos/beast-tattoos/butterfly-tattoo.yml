@@ -1,0 +1,75 @@
+folder: sF8vjJX53gna5fsd
+name: Butterfly Tattoo
+type: feat
+_id: uaTattooButterfl
+img: icons/creatures/abilities/wings-birdlike-blue.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You know the
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLight00000]{Light}
+      cantrip. When you make a &amp;Reference[High Jump], you can use your
+      Dexterity modifier instead of your Strength modifier to determine how high
+      you can jump.</p>
+    chat: ''
+  identifier: butterfly-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: jdPhESykZNAeOojM
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplLight00000
+        optional: false
+        spell:
+          ability:
+            - wis
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      value: {}
+      level: 0
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: magicTattoos
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471531967
+  modifiedTime: 1774471531967
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaTattooButterfl'

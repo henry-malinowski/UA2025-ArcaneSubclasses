@@ -1,0 +1,17 @@
+type: Item
+folder: LG3eOwssPclfDoF2
+name: Transmuter's Stones
+color: null
+sorting: a
+_id: UFDpc5QPXeAOfP7p
+description: ''
+sort: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  lastModifiedBy: null
+_key: '!folders!UFDpc5QPXeAOfP7p'

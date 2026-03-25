@@ -1,0 +1,194 @@
+folder: 7Fg2bmqjqPI3EXTf
+name: Unyielding Will
+type: feat
+_id: uawlkUnyieldingW
+img: icons/magic/unholy/silhouette-robe-evil-power.webp
+system:
+  activities:
+    UzRluC2Ug80TppV0:
+      type: damage
+      _id: UzRluC2Ug80TppV0
+      sort: 0
+      activation:
+        type: ''
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: activityUses
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: radius
+          size: '10'
+          count: ''
+        affects:
+          choice: true
+          type: space
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery:
+          - period: turnStart
+            type: recoverAll
+        max: '1'
+      damage:
+        critical:
+          allow: false
+        parts:
+          - custom:
+              enabled: false
+              formula: ''
+            number: 2
+            denomination: 6
+            bonus: ''
+            types:
+              - necrotic
+            scaling:
+              number: 1
+      name: Concentration save success
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    kP19yJqlC6eKEAkE:
+      type: heal
+      _id: kP19yJqlC6eKEAkE
+      sort: 0
+      activation:
+        type: ''
+        value: null
+        override: false
+        condition: When you fail a saving throw to maintain concentration.
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: activityUses
+            value: '1'
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery:
+          - period: lr
+            type: recoverAll
+        max: '1'
+      healing:
+        number: 1
+        denomination: 10
+        types:
+          - temphp
+        custom:
+          enabled: false
+        scaling:
+          number: 1
+        bonus: '@classes.warlock.levels'
+      name: Concentration save failure
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>When you succeed on a saving throw to maintain
+      &amp;Reference[Concentration], each creature of your choice in a 10-foot
+      Emanation originating from you takes [[/damage type=necrotic 2d6]] damage.
+      Once you use this benefit, you can’t do so again until the start of your
+      next turn.</p><p>In addition, when you fail a saving throw to maintain
+      Concentration, you can choose to succeed instead, and you gain a number of
+      Temporary Hit Points equal to 1d10 plus your Warlock level. Once you use
+      this feature, you can’t do so again until you finish a &amp;Reference[Long
+      Rest].</p>
+    chat: ''
+  identifier: unyielding-will
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Hexblade Patron
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    riders:
+      activity: []
+      effect: []
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472197291
+  modifiedTime: 1774472197291
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawlkUnyieldingW'

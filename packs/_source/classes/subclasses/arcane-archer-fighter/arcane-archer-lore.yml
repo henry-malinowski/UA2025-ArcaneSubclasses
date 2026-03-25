@@ -1,0 +1,109 @@
+folder: rvEqhRaVX1tvgcQd
+name: Arcane Archer Lore
+type: feat
+_id: uaftrArcherLore0
+img: icons/sundries/books/book-symbol-tree-silver-green.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You learn magical theory and secrets of nature, granting you the
+      following benefits.</p><p><strong>Cantrip.</strong> You know either the
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDruidcraft]{Druidcraft}
+      or
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]{Prestidigitation}
+      cantrip. Intelligence is your spellcasting ability for
+      it.</p><p><strong>Skills.</strong> You gain proficiency in the Arcana and
+      Nature skills. If you already have one of these proficiencies, you instead
+      gain proficiency in a different skill of your choice (or with two other
+      skills if you have both).</p>
+    chat: ''
+  identifier: arcane-archer-lore
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemChoice
+      _id: LY0lj2rneUtb0e3A
+      configuration:
+        allowDrops: false
+        choices:
+          '3':
+            count: 1
+            replacement: false
+        pool:
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplDruidcraft
+          - uuid: Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi
+        spell:
+          ability:
+            - int
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          method: spell
+          prepared: 2
+        type: spell
+        restriction:
+          level: '0'
+          list: []
+      value:
+        added: {}
+        replaced: {}
+      title: Cantrip
+      hint: >-
+        You know either the Druidcraft or Prestidigitation cantrip. Intelligence
+        is your spellcasting ability for it.
+    - type: Trait
+      _id: QBhg36nZL0K2LQhP
+      configuration:
+        allowReplacements: true
+        choices: []
+        grants:
+          - skills:arc
+          - skills:nat
+        mode: default
+      value:
+        chosen: []
+      level: 3
+      title: Skills
+      hint: >-
+        You gain proficiency in the Arcana and Nature skills. If you already
+        have one of these proficiencies, you instead gain proficiency in a
+        different skill of your choice (or with two other skills if you have
+        both).
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471927675
+  modifiedTime: 1774471927675
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaftrArcherLore0'

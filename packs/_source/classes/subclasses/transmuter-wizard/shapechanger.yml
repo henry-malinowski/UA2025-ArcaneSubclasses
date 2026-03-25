@@ -1,0 +1,139 @@
+folder: ruUJ3IBKmm07XVJU
+name: Shapechanger
+type: feat
+_id: uawzdShapechange
+img: icons/creatures/mammals/cat-hunched-glowing-red.webp
+system:
+  activities:
+    sprG17pTvnDdJWSW:
+      type: utility
+      name: Apply Modifications
+      _id: sprG17pTvnDdJWSW
+      sort: 0
+      activation:
+        type: ''
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '1'
+  advancement:
+    - type: ItemGrant
+      _id: vpZ3JT7OTKFV37gf
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplPolymorph0
+        optional: false
+        spell:
+          ability:
+            - int
+          method: spell
+          uses:
+            max: '1'
+            per: lr
+            requireSlot: false
+          prepared: 2
+      value: {}
+      level: 10
+      title: ''
+      hint: ''
+  description:
+    value: >-
+      <p>You always have the
+      <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPolymorph0]{Polymorph}</em>
+      spell prepared and can cast it once without expending a spell slot. You
+      regain the ability to cast it in this way when you finish a
+      &amp;Reference[Long Rest].</p><p>In addition, when you target yourself
+      with the spell, you can modify the spell to gain the benefits below. Once
+      you modify the spell using this feature, you can’t do so again until you
+      finish a &amp;Reference[Long Rest].</p><p><em><strong>Game
+      Statistics.</strong></em> You retain your personality, memories, and
+      ability to speak. You also retain your Intelligence, Wisdom, and Charisma
+      scores; class features; languages; and feats.</p><p><em><strong>Transmute
+      Spells.</strong></em> You can cast Transmutation spells while
+      shape-shifted, except for any spell with a Material component that has a
+      cost specified or is consumed by the spell.</p>
+    chat: ''
+  identifier: shapechanger
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 10
+  properties: []
+  requirements: Transmuter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472380181
+  modifiedTime: 1774472380181
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdShapechange'

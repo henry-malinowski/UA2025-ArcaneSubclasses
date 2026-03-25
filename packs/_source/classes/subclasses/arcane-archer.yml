@@ -1,0 +1,137 @@
+folder: enRMGLXpMJheNlU5
+name: Arcane Archer
+type: subclass
+_id: uaftrArcaneArche
+img: modules/UA2025-ArcaneSubclasses/assets/icons/classes/arcane-archer.webp
+system:
+  description:
+    value: >-
+      <blockquote><p>Deploy Magical Effects through Enchanted
+      Ammunition</p></blockquote><p>An Arcane Archer studies a unique elven
+      method of archery that weaves magic into attacks to produce supernatural
+      effects. The first Arcane Archers stood watch over their communities,
+      keeping a keen eye out for dangers and using magic-infused arrows to
+      defeat monsters and invaders. Over the centuries, other species have
+      learned the elves’ mystical methods of blending arcane aptitude with
+      archery and broadened their application to ranged weapons of many kinds
+      while applying those talents to an adventuring life.</p>
+    chat: ''
+  identifier: arcane-archer
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: UIGbgg8Kp9fIXDgq
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcherLore0
+          - optional: false
+            uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: mAHXU0YVdvPaG1rV
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrCurvingShot
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 7
+      title: ''
+      hint: ''
+    - type: ItemGrant
+      _id: vhPWLOyKM1Fa1k0l
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrEverReadySh
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 10
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: J4brqoNRmHlYpT8b
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneBurst
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 15
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: vlaUda9vqz6KuOu1
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrMasterfulSh
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 18
+      title: Subclass Features
+      hint: ''
+    - type: ScaleValue
+      _id: YTZiOpwgBOYDhklO
+      configuration:
+        identifier: ''
+        type: dice
+        distance:
+          units: ''
+        scale:
+          '3':
+            number: 1
+            faces: 6
+            modifiers: []
+          '10':
+            number: 1
+            faces: 8
+            modifiers: []
+          '15':
+            number: 1
+            faces: 10
+            modifiers: []
+          '18':
+            number: 1
+            faces: 12
+            modifiers: []
+      value: {}
+      title: Arcane Shot Die
+      hint: ''
+  classIdentifier: fighter
+  spellcasting:
+    progression: none
+    preparation:
+      formula: ''
+    ability: int
+effects: []
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471700278
+  modifiedTime: 1774471973044
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaftrArcaneArche'

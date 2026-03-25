@@ -1,0 +1,162 @@
+folder: Ob2PwZO5R0Qxi2uA
+name: Necromancy Spellbook
+type: feat
+_id: uawzdSpellbookNe
+img: icons/sundries/books/book-leaves-circle.webp
+system:
+  activities:
+    wNfmgGRuniCK6K8e:
+      type: heal
+      _id: wNfmgGRuniCK6K8e
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: When you cast a Necromancy spell using a spell slot.
+      consumption:
+        scaling:
+          allowed: true
+          max: '9'
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: ft
+        special: ''
+        value: '60'
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: Undead creature
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      healing:
+        number: null
+        denomination: null
+        types:
+          - healing
+        custom:
+          enabled: true
+          formula: '@scaling+@classes.wizard.level'
+        scaling:
+          number: 1
+          mode: ''
+        bonus: ''
+      name: Grim Harvest
+      img: systems/dnd5e/icons/svg/schools/necromancy.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>The necromantic secrets in your spellbook grant you additional powers.
+      You gain the following benefits.</p><p><strong>Necrotic
+      Resistance.</strong> You have Resistance to Necrotic
+      damage.</p><p><strong>Grim Harvest.</strong> When you cast a Necromancy
+      spell using a spell slot, you can choose an Undead creature you can see
+      within 60 feet of yourself to regain a number of &amp;Reference[Hit
+      Points] equal to the level of the spell slot expended plus your Wizard
+      level.</p><p><strong>Undead Familiar.</strong> The
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFindFamili]{Find
+      Familiar} spell appears in your spellbook. When you cast the spell, you
+      choose one of the normal forms for your familiar or one of the following
+      special forms:
+      @UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobSkeleton00]{Skeleton}
+      or
+      @UUID[Compendium.dnd-players-handbook.actors.Actor.phbmobZombie0000]{Zombie}
+      (see appendix B of the Player’s Handbook for the familiar’s stat
+      block).</p>
+    chat: ''
+  identifier: necromancy-spellbook
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: Trait
+      title: Necrotic Resistance
+      _id: S3lkLyLeA4z7Q5hX
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - dr:necrotic
+        mode: default
+      level: 3
+      hint: You have Resistance to Necrotic damage.
+      value: {}
+    - type: ItemGrant
+      title: Undead Familiar
+      _id: Y9Jj4RQILCwT3LwE
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplFindFamili
+        optional: false
+        spell:
+          ability:
+            - int
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 3
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Necromancer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472246553
+  modifiedTime: 1774472246553
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdSpellbookNe'

@@ -1,0 +1,119 @@
+folder: qNPbqQvQZqEX9v8r
+name: Splintered Summons
+type: feat
+_id: uawzdSplinteredS
+img: icons/magic/defensive/illusion-evasion-echo-purple.webp
+system:
+  activities:
+    rIJkedMaYu0EFtE9:
+      type: utility
+      name: Regain Usage
+      _id: rIJkedMaYu0EFtE9
+      sort: 0
+      activation:
+        type: ''
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: true
+          max: '9'
+        spellSlot: true
+        targets:
+          - type: spellSlots
+            value: '1'
+            target: '5'
+            scaling:
+              mode: level
+              formula: ''
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '1'
+  advancement: []
+  description:
+    value: >-
+      <p>When you cast <em>Summon Aberration</em>, <em>Summon Construct</em>,
+      <em>Summon Dragon</em>, <em>Summon Elemental</em>, or <em>Summon Fey</em>
+      using a spell slot, you can modify the spell to summon two creatures with
+      the spell instead of one. Each creature is of the same kind, uses the stat
+      block and rules denoted by the spell, and manifests in a different
+      unoccupied space of your choice within the spell’s range, but the summoned
+      creatures’ Hit Points are halved. If you lose Concentration on the spell,
+      both creatures disappear.</p><p>Once you use this feature to modify a
+      spell in this way, you must finish a Long Rest before you do so again. You
+      can also restore your use of it by expending a level 5+ spell slot (no
+      action required).</p>
+    chat: ''
+  identifier: splintered-summons
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 14
+  properties: []
+  requirements: Conjurer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472058239
+  modifiedTime: 1774472058239
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdSplinteredS'

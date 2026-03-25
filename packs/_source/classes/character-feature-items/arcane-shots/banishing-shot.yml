@@ -1,0 +1,192 @@
+folder: leqfU0wClp52hA4n
+name: Banishing Shot
+type: feat
+_id: uaAshtBanishing0
+img: icons/magic/movement/portal-vortex-orange.webp
+system:
+  activities:
+    Tpx9SGvvqahcrZif:
+      type: save
+      _id: Tpx9SGvvqahcrZif
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: When you hit a creature and deal damage to it
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: round
+        concentration: false
+        override: false
+        value: '1'
+      effects:
+        - _id: YdzGneYkZmZCxPiT
+          level: {}
+          onSave: false
+      range:
+        override: false
+        units: any
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        parts:
+          - custom:
+              enabled: true
+              formula: '@scale.arcane-archer.arcane-shot-die.die'
+            number: null
+            denomination: 0
+            bonus: ''
+            types:
+              - psychic
+            scaling:
+              number: 1
+        onSave: full
+      save:
+        ability:
+          - cha
+        dc:
+          calculation: int
+          formula: ''
+      name: Banishing Shot
+      img: systems/dnd5e/icons/svg/schools/conjuration.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your ammunition temporarily sequesters your target in a harmless
+      demiplane. The creature you hit takes additional Psychic damage equal to
+      [[/damage @scale.arcane-archer.arcane-shot-die psychic]]{one roll of your
+      Arcane Shot Die} and must succeed on a [[/save cha
+      dc=@abilities.int.dc]]{Charisma saving throw} or be banished. While
+      banished, the creature has the &amp;Reference[Incapacitated] condition and
+      a &amp;Reference[Speed] of 0. At the end of its next turn, the target
+      reappears in the space it left or, if that space is occupied, in the
+      nearest unoccupied space.</p>
+    chat: ''
+  identifier: banishing-shot
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: null
+    repeatable: false
+    items: []
+  properties:
+    - mgc
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: arcaneShot
+effects:
+  - name: Banished
+    img: icons/magic/movement/portal-vortex-orange.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtBanishing0
+    _id: YdzGneYkZmZCxPiT
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.movement.walk
+        mode: 3
+        value: '0'
+        priority: null
+      - key: system.attributes.movement.burrow
+        mode: 3
+        value: '0'
+        priority: null
+      - key: system.attributes.movement.climb
+        mode: 3
+        value: '0'
+        priority: null
+      - key: system.attributes.movement.fly
+        mode: 3
+        value: '0'
+        priority: null
+      - key: system.attributes.movement.swim
+        mode: 3
+        value: '0'
+        priority: null
+    disabled: false
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: 1
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: false
+    statuses:
+      - incapacitated
+      - invisible
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uaAshtBanishing0.YdzGneYkZmZCxPiT'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471424321
+  modifiedTime: 1774471939839
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaAshtBanishing0'

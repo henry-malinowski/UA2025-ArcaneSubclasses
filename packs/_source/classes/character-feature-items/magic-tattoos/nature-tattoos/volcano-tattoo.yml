@@ -1,0 +1,80 @@
+folder: 3TiMzKAEoA0S6drd
+name: Volcano Tattoo
+type: feat
+_id: uaTattooVolcano0
+img: icons/magic/earth/volcano-explosion-lava-orange.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You gain Resistance to one of the following damage types of your
+      choice: Acid, Fire, or Poison. Whenever you finish a &amp;Reference[Short
+      Rest]{Short} or &amp;Reference[Long Rest], or use your
+      @UUID[Compendium.dnd-players-handbook.classes.Item.phbmnkUncannyMet]{Uncanny
+      Metabolism} feature, you can change this choice.</p><section
+      class="secret" id="secret-tNzA0I8zxcLfHy3n"><p><strong>Foundry
+      Note</strong></p><p>You may switch the damage resistence granted by this
+      tatoo, Click the kebab icon on the right side of the character sheet for
+      the type of Tattoo you wish to change and then click "Edit". Switch to the
+      Advancement tab. Click the gear icon in the Level X section.</p></section>
+    chat: ''
+  identifier: volcano-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: Trait
+      _id: wm9tlvtpAqgRC7vl
+      configuration:
+        allowReplacements: false
+        choices:
+          - count: 1
+            pool:
+              - dr:acid
+              - dr:fire
+              - dr:poison
+        grants: []
+        mode: default
+      level: 0
+      title: ''
+      hint: >-
+        You gain Resistance to one of the following damage types of your choice:
+        Acid, Fire, or Poison. Whenever you finish a Short or Long Rest, or use
+        your Uncanny Metabolism feature, you can change this choice.
+      value: {}
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 11
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: magicTattoos
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471638312
+  modifiedTime: 1774471638312
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaTattooVolcano0'

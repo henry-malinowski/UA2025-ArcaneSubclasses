@@ -1,0 +1,99 @@
+folder: enRMGLXpMJheNlU5
+name: Hexblade Patron
+type: subclass
+_id: uawlkHexbladePat
+img: modules/UA2025-ArcaneSubclasses/assets/icons/classes/hexblade.webp
+system:
+  description:
+    value: >-
+      <blockquote><p>Forge a Pact with a Cursed Blade</p></blockquote><p>You’ve
+      made a pact with a sentient magic weapon and the cursed forces contained
+      within its blade. Such a weapon could be the sword sheathed at your side,
+      or it could be a manifestation of an infamous magic weapon like Blackrazor
+      or the Sword of Kas projecting its power to further its legend. To those
+      willing to follow this weapon’s whims, these inscrutable patrons offer the
+      power to bestow malignant curses, deliver punishing blows, and bolster the
+      wielder.</p>
+    chat: ''
+  identifier: hexblade
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: V9XnXMkpSXg0T2wK
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkHexbladesCu
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkUnyieldingW
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkHexbladeSpe
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: TKDKw2mRrH9euGKl
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkMalignBruta
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 6
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: Pt97JxozCbCL06dX
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkArmorofHexe
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 10
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: G8X01kYvb18qZXRF
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkMasterfulHe
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 14
+      title: Subclass Features
+      hint: ''
+  classIdentifier: warlock
+  spellcasting:
+    progression: none
+    preparation:
+      formula: ''
+    ability: ''
+effects: []
+sort: 112500
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471753857
+  modifiedTime: 1774472197411
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawlkHexbladePat'

@@ -1,0 +1,107 @@
+folder: rvEqhRaVX1tvgcQd
+name: Masterful Shots
+type: feat
+_id: uaftrMasterfulSh
+img: icons/skills/ranged/arrows-flying-salvo-blue-light.webp
+system:
+  activities:
+    G1XbLzGYNIlauEyF:
+      type: utility
+      _id: G1XbLzGYNIlauEyF
+      sort: 0
+      activation:
+        type: reaction
+        override: false
+        condition: When a creature you can see misses you with an attack roll
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You employ agility in your sharpshooting When a creature you can see
+      misses you with an attack roll, you can take a
+      &amp;Reference[Reaction]{Reaction} to move up to half your
+      &amp;Reference[Speed] away from the attacker without provoking
+      &amp;Reference[Opportunity Attacks]. You can then make a ranged attack
+      roll against the attacker as part of this Reaction if the attacker is
+      within the weapon’s range.</p>
+    chat: ''
+  identifier: masterful-shots
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 18
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471972919
+  modifiedTime: 1774471972919
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaftrMasterfulSh'

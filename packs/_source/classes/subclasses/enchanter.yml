@@ -1,0 +1,102 @@
+folder: enRMGLXpMJheNlU5
+name: Enchanter
+type: subclass
+_id: uawzdEnchanter00
+img: modules/UA2025-ArcaneSubclasses/assets/icons/classes/enchanter.webp
+system:
+  description:
+    value: >-
+      <blockquote><p>Entrance and Beguile Others</p></blockquote><p>Your magic
+      clouds or captivates minds. Some Enchanters use their abilities to
+      encourage peace and soften cruelty, while others use their mind-altering
+      magic for selfish ends. Many Enchanters fall somewhere in between.</p>
+    chat: ''
+  identifier: enchanter
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: f50QemTi5Q6L0wU5
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdHypnoticPre
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdEnchantingC
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdEnchantSava
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: eki7lReBgaftSLm5
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdSplitEnchan
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 6
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: VB5mESb2csQswfTN
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdInstinctive
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 10
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: 3aI9vSvtTsmUbO1E
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdAlterMemori
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: '1'
+            per: lr
+            requireSlot: false
+          method: spell
+          prepared: 2
+      value: {}
+      level: 14
+      title: Subclass Features
+      hint: ''
+  classIdentifier: wizard
+  spellcasting:
+    progression: none
+    preparation:
+      formula: ''
+    ability: ''
+effects: []
+sort: 103125
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471717682
+  modifiedTime: 1774472126508
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdEnchanter00'

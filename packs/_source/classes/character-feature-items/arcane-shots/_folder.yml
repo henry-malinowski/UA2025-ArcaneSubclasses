@@ -1,0 +1,19 @@
+name: Arcane Shots
+sorting: a
+folder: LG3eOwssPclfDoF2
+type: Item
+_id: leqfU0wClp52hA4n
+description: ''
+sort: 200000
+color: null
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 4.4.2
+  createdTime: null
+  modifiedTime: 1774466208113
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!folders!leqfU0wClp52hA4n'

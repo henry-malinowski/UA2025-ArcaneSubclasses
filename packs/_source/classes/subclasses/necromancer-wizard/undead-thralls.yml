@@ -1,0 +1,136 @@
+folder: Ob2PwZO5R0Qxi2uA
+name: Undead Thralls
+type: feat
+_id: uawzdUndeadThral
+img: icons/magic/death/undead-skeleton-rags-fire-green.webp
+system:
+  activities:
+    lyaxraK5sbwiXxxD:
+      type: utility
+      name: Apply Undead Benefits
+      _id: lyaxraK5sbwiXxxD
+      sort: 0
+      activation:
+        type: ''
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: true
+          max: '9'
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: any
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You always have
+      @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplAnimateDea]{Animate
+      Dead} prepared and can cast it once without expending a spell slot.
+      Whenever you start casting the spell, you can modify it so that the
+      spell’s effective level is increased by 1.</p><p>In addition, whenever you
+      cast a Necromancy spell using a spell slot that creates or summons an
+      Undead, the Undead gains the benefits below.</p><p><em><strong>Undead
+      Fortitude.</strong></em> The Undead’s Hit Point maximum and current Hit
+      points increase by a number equal to the level of the spell slot used plus
+      your Intelligence modifier for the duration of the
+      spell.</p><p><em><strong>Withering Strike.</strong></em> Whenever the
+      Undead hits a creature with an attack roll, the Undead deals extra
+      Necrotic damage equal to your Intelligence modifier (minimum of 1 Necrotic
+      damage).</p>
+    chat: ''
+  identifier: undead-thralls
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: nSP6CWSwcLNxeSdG
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.dnd-players-handbook.spells.Item.phbsplAnimateDea
+        optional: false
+        spell:
+          ability: []
+          method: spell
+          uses:
+            max: '1'
+            per: lr
+            requireSlot: false
+          prepared: 2
+      value: {}
+      level: 6
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: null
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Necromancer
+  type:
+    value: ''
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472254598
+  modifiedTime: 1774472254598
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdUndeadThral'

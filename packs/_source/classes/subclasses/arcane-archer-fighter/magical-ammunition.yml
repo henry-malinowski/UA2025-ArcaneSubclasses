@@ -1,0 +1,312 @@
+folder: rvEqhRaVX1tvgcQd
+name: Magical Ammunition
+type: feat
+_id: uaftrMagicalAmmu
+img: icons/weapons/ammunition/arrow-broadhead-glowing-orange.webp
+system:
+  activities:
+    nRSrOw3AadTy9Jup:
+      type: utility
+      name: Restore Use
+      _id: nRSrOw3AadTy9Jup
+      sort: 200000
+      activation:
+        type: action
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '-1'
+            target: ''
+            scaling: {}
+          - type: itemUses
+            value: '1'
+            target: Compendium.dnd-players-handbook.classes.Item.phbftrSecondWind
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      img: systems/dnd5e/icons/svg/activity/heal.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    NNbVS9UNhhywXHZA:
+      type: utility
+      name: Darkening Shot
+      _id: NNbVS9UNhhywXHZA
+      sort: 100000
+      activation:
+        type: action
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: minute
+        concentration: false
+        override: false
+        value: '1'
+      effects: []
+      range:
+        units: any
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: sphere
+          size: '15'
+          count: ''
+        affects:
+          choice: false
+          type: space
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: >-
+          Creatures in the area have -5 to Wisdom (Perception) checks and
+          Passive Perception
+        formula: ''
+      img: systems/dnd5e/icons/svg/schools/evocation.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    ft45OJa1vPFJkcvG:
+      type: utility
+      name: Unlocking Shot
+      _id: ft45OJa1vPFJkcvG
+      sort: 0
+      activation:
+        type: action
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: any
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: sphere
+          size: '15'
+          count: ''
+        affects:
+          choice: false
+          type: object
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      img: systems/dnd5e/icons/svg/schools/transmutation.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    5pX17YrQzrhq22pl:
+      type: utility
+      name: Vine Shot
+      _id: 5pX17YrQzrhq22pl
+      sort: 0
+      activation:
+        type: action
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: minute
+        concentration: false
+        override: false
+        value: '10'
+      effects: []
+      range:
+        units: any
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: space
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      img: systems/dnd5e/icons/svg/schools/conjuration.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+      - period: sr
+        type: recoverAll
+    max: '1'
+  advancement: []
+  description:
+    value: >-
+      <p>You learn to imbue your ammunition with magical properties. As a Magic
+      action, you can imbue a piece of nonmagical ammunition with one of the
+      following magical properties and fire it at a solid surface you can see
+      within the weapon’s range. On a hit, the ammunition’s effect activates,
+      and the ammunition attaches to the surface it hit for the duration of the
+      effect; when the effect ends, the ammunition is destroyed.</p><p>Once you
+      use this feature, you can’t do so again until you finish a Short or Long
+      Rest. You can also restore your use of this feature by expending a use of
+      your Second Wind (no action required).</p><p><em><strong>Darkening
+      Shot.</strong></em> Magical shadows fill a 15-foot Emanation originating
+      from the ammunition for 1 minute. Nonmagical flames in the Emanation are
+      extinguished, and creatures in the Emanation have a –5 penalty to Wisdom
+      (Perception) checks and Passive Perception.</p><p><em><strong>Unlocking
+      Shot.</strong></em> A burst of magic fills a 15-foot Emanation originating
+      from the ammunition. A loud knock, audible up to 300 feet away, also emits
+      from the ammunition. Any object in the Emanation that is held shut by a
+      mundane lock or that is stuck or barred becomes unlocked, unstuck, or
+      unbarred. If the object has multiple locks, only one of them is
+      unlocked.</p><p><em><strong>Vine Shot.</strong></em> A 60-foot-long vine
+      grows from the ammunition. You and other creatures can then climb it. The
+      vine withers away after 10 minutes.</p>
+    chat: ''
+  identifier: magical-ammunition
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 7
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471964723
+  modifiedTime: 1774471964723
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaftrMagicalAmmu'

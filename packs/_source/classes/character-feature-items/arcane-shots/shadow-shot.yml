@@ -1,0 +1,167 @@
+folder: leqfU0wClp52hA4n
+name: Shadow Shot
+type: feat
+_id: uaAshtShadow0000
+img: icons/magic/perception/shadow-stealth-eyes-purple.webp
+system:
+  activities:
+    tmSHLLgFVAbBYoXg:
+      type: save
+      _id: tmSHLLgFVAbBYoXg
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: When you hit a creature and deal damage to it
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneShot0
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: round
+        concentration: false
+        override: false
+        value: '1'
+      effects:
+        - _id: Cog3kI3RJu7pD10K
+          level: {}
+          onSave: false
+      range:
+        override: false
+        units: any
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        parts:
+          - custom:
+              enabled: true
+              formula: '@scale.arcane-archer.arcane-shot-die.die'
+            number: null
+            denomination: 0
+            bonus: ''
+            types:
+              - psychic
+            scaling:
+              number: 1
+        onSave: full
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: int
+          formula: ''
+      name: Shadow Shot
+      img: systems/dnd5e/icons/svg/statuses/blinded.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Your ammunition occludes your foe’s vision with shadows. The creature
+      you hit takes additional Psychic damage equal to [[/damage
+      @scale.arcane-archer.arcane-shot-die.die psychic]]{one roll of your Arcane
+      Shot Die}, and it must succeed on a [[/save wis
+      dc=@abilities.int.dc]]{Wisdom saving throw} or have the
+      &amp;Reference[Blinded] condition until the end of its next turn.</p>
+    chat: ''
+  identifier: shadow-shot
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: null
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Arcane Archer
+  type:
+    value: class
+    subtype: arcaneShot
+effects:
+  - name: Blinded
+    img: icons/magic/perception/shadow-stealth-eyes-purple.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaAshtShadow0000
+    transfer: false
+    _id: Cog3kI3RJu7pD10K
+    type: base
+    system: {}
+    changes: []
+    disabled: false
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: 1
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    statuses:
+      - blinded
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uaAshtShadow0000.Cog3kI3RJu7pD10K'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471502960
+  modifiedTime: 1774471939839
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaAshtShadow0000'

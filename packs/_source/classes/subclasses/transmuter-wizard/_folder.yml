@@ -1,0 +1,19 @@
+name: Transmuter (Wizard)
+sorting: a
+folder: enRMGLXpMJheNlU5
+type: Item
+_id: ruUJ3IBKmm07XVJU
+description: ''
+sort: 900000
+color: null
+flags: {}
+_stats:
+  duplicateSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 4.4.2
+  createdTime: null
+  modifiedTime: 1774466304889
+  lastModifiedBy: dnd5ebuilder0000
+  exportSource: null
+_key: '!folders!ruUJ3IBKmm07XVJU'

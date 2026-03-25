@@ -1,0 +1,117 @@
+folder: 7RsWeF4Wijwb6wpQ
+name: Ancestor's Ward
+type: feat
+_id: uascrAncestorsWa
+img: icons/magic/defensive/shield-barrier-blades-teal.webp
+system:
+  activities:
+    GqTjUGjntGTcPgUC:
+      type: utility
+      _id: GqTjUGjntGTcPgUC
+      sort: 0
+      activation:
+        type: special
+        value: null
+        override: false
+        condition: When you fail a saving throw against a spell.
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: Automatically succeed saving throw against a spell
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 1
+    recovery:
+      - period: otherAbility
+        type: recoverAll
+    max: '1'
+  description:
+    value: >-
+      <p>Your ancestor’s protection redirects harmful magic away from you. While
+      your
+      @UUID[Compendium.dnd-players-handbook.classes.Item.phbscrInnateSorc]{Innate
+      Sorcery} feature is active, you gain &amp;Reference[Advantage] on saving
+      throws against spells. Once during your use of Innate Sorcery, when you
+      fail a saving throw against a spell, you can choose to succeed
+      instead.</p>
+    chat: ''
+  identifier: ancestors-ward
+  source:
+    revision: 1
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 18
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Ancestral Sorcery
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags:
+  UA2025-ArcaneSubclasses:
+    recoverOnUse:
+      '0': Compendium.dnd-players-handbook.classes.Item.phbscrInnateSorc
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471841083
+  modifiedTime: 1774471841083
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uascrAncestorsWa'

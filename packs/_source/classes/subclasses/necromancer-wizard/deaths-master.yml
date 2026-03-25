@@ -1,0 +1,267 @@
+folder: Ob2PwZO5R0Qxi2uA
+name: Death's Master
+type: feat
+_id: uawzdDeathsMaste
+img: icons/magic/death/hand-undead-skeleton-fire-green.webp
+system:
+  activities:
+    GCuGpEKM7GGBamQT:
+      type: heal
+      _id: GCuGpEKM7GGBamQT
+      sort: 0
+      activation:
+        type: bonus
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: any
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      healing:
+        number: null
+        denomination: null
+        types:
+          - temphp
+        custom:
+          enabled: true
+          formula: '@classes.wizard.levels'
+        scaling:
+          number: 1
+        bonus: ''
+      name: Bolster Undead
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    2LKJiF92TDYUmqVl:
+      type: save
+      name: Extinguish Undead
+      _id: 2LKJiF92TDYUmqVl
+      sort: 0
+      activation:
+        type: action
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: true
+          max: ''
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects:
+        - _id: VgHQBk6TpaUNGNBN
+          level: {}
+          onSave: false
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: radius
+          size: '10'
+          count: ''
+        affects:
+          choice: false
+          type: creature
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      damage:
+        onSave: half
+        parts:
+          - custom:
+              enabled: true
+              formula: d6
+            number: null
+            denomination: null
+            bonus: ''
+            types:
+              - necrotic
+            scaling:
+              mode: half
+              number: 1
+              formula: d6
+      save:
+        ability:
+          - dex
+        dc:
+          calculation: spellcasting
+          formula: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    erBHkKkBUnnULSAr:
+      type: forward
+      name: Extinguish Undead (Non-controlled)
+      _id: erBHkKkBUnnULSAr
+      sort: 0
+      activation:
+        type: action
+        override: false
+      consumption:
+        scaling:
+          allowed: true
+          max: '9'
+        spellSlot: true
+        targets:
+          - type: spellSlots
+            value: '1'
+            target: '5'
+            scaling:
+              mode: level
+              formula: ''
+      description:
+        chatFlavor: Takes a Reaction and expends a level 5+ spell slot
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      activity:
+        id: 2LKJiF92TDYUmqVl
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>Abstruse rituals within your spellbook allow you mastery over forces of
+      death. While holding your spellbook, you gain the following
+      benefits.</p><p><strong>Bolster Undead.</strong> As a &amp;Reference[Bonus
+      Action], choose any number of Undead you have created or summoned with a
+      Necromancy spell that are within 60 feet of you. Those Undead each gain
+      Temporary Hit Points [[/heal @classes.wizard.levels temphp]]{equal to your
+      Wizard level}. Once an Undead gains Temporary Hit Points from this
+      feature, it can’t gain them in this way again for the next 24
+      hours.</p><p><strong>Extinguish Undead.</strong> When an Undead creature
+      you can see is reduced to 0 Hit Points, you can cause it to explode with
+      necrotic energy. Roll a number of d6s equal to half the creature’s
+      unexpended Hit Dice (round up, minimum of 1d6) and add them together. Each
+      creature in a 10-foot Emanation originating from the Undead makes a
+      Dexterity saving throw. On a failed save, a target takes Necrotic damage
+      equal to the number rolled and can’t take Reactions until the start of its
+      next turn. On a successful save, a target takes half as much damage only.
+      When you use this feature to explode an Undead creature you don’t control,
+      you must take a Reaction and expend a level 5+ spell slot to do so.</p>
+    chat: ''
+  identifier: deaths-master
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 14
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Necromancer
+  type:
+    value: class
+    subtype: ''
+effects:
+  - name: No Reactions
+    img: icons/magic/death/hand-undead-skeleton-fire-green.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdDeathsMaste
+    transfer: false
+    _id: VgHQBk6TpaUNGNBN
+    type: base
+    system: {}
+    changes: []
+    disabled: false
+    duration:
+      startTime: null
+      combat: null
+      seconds: null
+      rounds: 1
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uawzdDeathsMaste.VgHQBk6TpaUNGNBN'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472212898
+  modifiedTime: 1774472213023
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdDeathsMaste'

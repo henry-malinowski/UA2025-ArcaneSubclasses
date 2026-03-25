@@ -1,0 +1,601 @@
+name: UA2025-ArcaneSubclasses
+_id: uaArcaneSubclass
+pages:
+  - sort: 1100000
+    name: UA2025-ArcaneSubclasses
+    type: pdf
+    _id: oNzGSN7U7euc3G61
+    system: {}
+    title:
+      show: false
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: modules/UA2025-ArcaneSubclasses/assets/pdfs/UA2025-ArcaneSubclasses.pdf
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.oNzGSN7U7euc3G61'
+  - sort: 200000
+    name: Arcana Domain (Cleric)
+    type: subclass
+    _id: xgzfgfapyQTzCH5p
+    system:
+      item: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaclcArcanaDomai
+      description:
+        value: >-
+          <blockquote><p>Blend Conviction with Arcane
+          Power</p></blockquote><p>Magic suffuses the multiverse and fuels both
+          destruction and creation. Clerics with this domain view magical
+          knowledge not as power to be used in pursuit of personal ends, but as
+          a gift they have the responsibility to share.</p><p>Gods associated
+          with the
+          @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaclcArcanaDomai]{Arcana
+          Domain} know the secrets and potential of magic intimately. These gods
+          are often connected to knowledge, as learning and arcane power tend to
+          go hand-in-hand, or to secrecy or power.</p><hr><p><strong>Design
+          Note: Arcana Domain Updates</strong></p><p>Here are the main updates
+          in this subclass since its appearance in the Sword Coast Adventurer’s
+          Guide:</p><ul><li><p><strong>Arcane Domain Spells</strong> have been
+          revised.</p></li><li><p><strong>Arcane Initiate</strong> now gives you
+          Expertise in the Arcana skill.</p></li><li><p><strong>Modify
+          Magic</strong> is a new feature that replaces Arcane
+          Abjuration.</p></li><li><p><strong>Dispelling Recovery</strong>
+          (formerly named Spell Breaker) now uses <em>Dispel Magic</em> and also
+          triggers when you remove a condition from a
+          creature.</p></li><li><p><strong>Arcane Mastery</strong> now lets you
+          change the Wizard spells you choose.</p></li></ul><hr>
+      style: '2024'
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.xgzfgfapyQTzCH5p'
+  - sort: 300000
+    name: Arcane Archer (Fighter)
+    type: subclass
+    _id: 6mRz1UKumTExfRPG
+    system:
+      item: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneArche
+      description:
+        value: >-
+          <blockquote><p>Deploy Magical Effects through Enchanted
+          Ammunition</p></blockquote><p>An
+          @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaftrArcaneArche]{Arcane
+          Archer} studies a unique elven method of archery that weaves magic
+          into attacks to produce supernatural effects. The first Arcane Archers
+          stood watch over their communities, keeping a keen eye out for dangers
+          and using magic-infused arrows to defeat monsters and invaders. Over
+          the centuries, other species have learned the elves’ mystical methods
+          of blending arcane aptitude with archery and broadened their
+          application to ranged weapons of many kinds while applying those
+          talents to an adventuring life.</p><hr><p><strong>Design Note: Arcane
+          Archer Updates</strong></p><p>Here are the main updates in this
+          subclass since its appearance in <em>Xanathar’s Guide to
+          Everything</em>:</p><ul><li><p><strong>Arcane Archer Lore</strong> now
+          gives you proficiency in both the Arcana and Nature
+          skills.</p></li><li><p><strong>Arcane Shot</strong> has been
+          redesigned. The feature now allows you to use any weapon with the
+          Ammunition property. You now use the Arcane Shot Die it grants for
+          extra damage in the options you select.</p></li><li><p><strong>Ever
+          Ready Shot</strong> is now available at a lower
+          level.</p></li><li><p><strong>Improved Shots</strong>,
+          <strong>Powerful Shots</strong>, and <strong>Masterful Shots</strong>
+          are new features that improve your Arcane Shot Die. They incorporate
+          prior damage increases to your Arcane Shot options but spread the
+          increases across more levels of
+          play.</p></li></ul><hr><p><strong>Design Note: Arcane Archer
+          Updates</strong></p><p>Here are the main updates in this subclass
+          since its last appearance in Unearthed
+          Arcana:</p><ul><li><p><strong>Curving Shot</strong> has been revised
+          to use the same ammunition but a new attack
+          roll.</p></li><li><p><strong>Magical Ammunition</strong> is a new
+          feature that grants magical effects to your ammunition that can be
+          used outside of combat.</p></li><li><p><strong>Ever-Ready
+          Shot</strong> is now available at a later level but always regains one
+          expended Arcane Shot Die.</p></li><li><p><strong>Arcane Burst</strong>
+          is a new feature that grants an additional effect to
+          Indomitable.</p></li><li><p><strong>Masterful Shots</strong> has been
+          redesigned and now allows you to reposition and
+          attack.</p></li></ul><hr>
+      style: '2024'
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.6mRz1UKumTExfRPG'
+  - sort: 400000
+    name: Tattooed Warrior (Monk)
+    type: subclass
+    _id: GsHabiSLRX2SR6TK
+    system:
+      item: Compendium.UA2025-ArcaneSubclasses.classes.Item.uamnkTattooedWar
+      description:
+        value: >-
+          <blockquote><p>Enhance Martial Arts with Your Magic
+          Tattoos</p></blockquote><p>Drawing from diverse body-marking
+          traditions from across the multiverse,
+          @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uamnkTattooedWar]{Tattooed
+          Warriors} can use arcane power imbued in their magic tattoos. These
+          Monks gain tattoos as they grow in martial prowess and insight.
+          Tattooed Warriors can cause their tattoos to change shape to access a
+          versatile suite of physical and magical effects to overcome
+          foes.</p><hr><p><strong>Design Note: Tattooed Warrior
+          Updates</strong></p><p>Here are the main updates in this subclass
+          since its last appearance in Unearthed Arcana:</p><ul><li><p>The
+          Tattooed Warrior has been redesigned. With some exceptions, the
+          tattoos now focus on additional abilities instead of
+          spells.</p></li><li><p><strong>Beast Tattoos</strong> still grant a
+          cantrip, but now each option provides a benefit that isn’t tied to a
+          level 1 spell.</p></li><li><p><strong>Celestial Tattoo</strong> has
+          been redesigned to provide uses of Focus Points outside of
+          combat.</p></li><li><p><strong>Nature Tattoo</strong> has been
+          condensed to provide Damage Resistance to a small suite of choices
+          that can change.</p></li><li><p><strong>Monster Tattoos</strong> has
+          been redesigned with new options.</p></li></ul><hr>
+      style: '2024'
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.GsHabiSLRX2SR6TK'
+  - sort: 500000
+    name: Ancestral Sorcery (Sorcerer)
+    type: subclass
+    _id: DeciQH374mSdLjNE
+    system:
+      item: Compendium.UA2025-ArcaneSubclasses.classes.Item.uasrcAncestralSo
+      description:
+        value: >-
+          <blockquote><p>Bear the Power of a Spellcasting
+          Lineage</p></blockquote><p>Your innate magic comes from a specific
+          ancestor who wielded such awesome magical power that a fragment of
+          their personality guides you. This ancestor grants you guidance and
+          direction as you explore your innate magical abilities. You might be
+          the ancestor’s sole surviving descendant, a reincarnation who bears an
+          eerie resemblance to your ancestor, or a victim of a curse gained from
+          handling your ancestor’s personal effects.</p>
+      style: '2024'
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.DeciQH374mSdLjNE'
+  - sort: 600000
+    name: Hexblade (Warlock)
+    type: subclass
+    _id: UTGzatPRWq7nOort
+    system:
+      item: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawlkHexbladePat
+      description:
+        value: >-
+          <blockquote><p>Forge a Pact with a Cursed
+          Blade</p></blockquote><p>You’ve made a pact with a sentient magic
+          weapon and the cursed forces contained within its blade. Such a weapon
+          could be the sword sheathed at your side, or it could be a
+          manifestation of an infamous magic weapon like <em>Blackrazor</em> or
+          the <em>Sword of Kas</em> projecting its power to further its legend.
+          To those willing to follow this weapon’s whims, these inscrutable
+          patrons offer the power to bestow malignant curses, deliver punishing
+          blows, and bolster the wielder.</p><hr><p><strong>Design Notes:
+          Hexblade Patron Updates</strong></p><p>Here are the main updates in
+          this subclass since its latest appearance in Unearthed
+          Arcana:</p><ul><li><p><strong>Hexblade Spells</strong> have been
+          revised.</p></li><li><p><strong>Hexblade’s Curse</strong> has returned
+          as a feature in its own right but can also loop through spells that
+          place a curse on a creature, such as Bestow Curse and Hex. Hungering
+          Hex has been moved to this level, and Accursed Shield is a new
+          feature.</p></li><li><p><strong>Unyielding Will</strong> is a new
+          feature that grants you benefits when maintaining Concentration on
+          spells.</p></li><li><p><strong>Malign Brutality</strong> is a new
+          feature that gives you additional benefits. Hindering Curse (formerly
+          the Stymieing Mark maneuver) has been moved
+          here.</p></li><li><p><strong>Armor of Hexes</strong> no longer has
+          limited uses and scales with your Warlock
+          level.</p></li><li><p><strong>Masterful Hex</strong> now increases the
+          power and usability of the updated Hexblade’s Curse
+          feature.</p></li></ul><hr>
+      style: ''
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.UTGzatPRWq7nOort'
+  - sort: 700000
+    name: Conjurer (Wizard)
+    type: subclass
+    _id: K3mLPdKwBqg0A6wi
+    system:
+      item: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdConjurer000
+      description:
+        value: >-
+          <blockquote><p>Step Across Space and Call Creatures from Thin
+          Air</p></blockquote><p>You consider distance and matter to be flexible
+          guidelines rather than physical laws.
+          @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdConjurer000]{Conjurers}
+          harness the power of magic that moves creatures instantly through
+          space and summons creatures to fight on their
+          behalf.</p><hr><p><strong>Design Note: Conjurer
+          Updates</strong></p><p>Here are the main updates in this subclass
+          since its appearance in the 2014 Player’s
+          Handbook:</p><ul><li><p><strong>Benign Transposition</strong> is now
+          available at a lower level, and the new <strong>Distant
+          Transposition</strong> and <strong>Quick Teleportation</strong>
+          features improve it.</p></li><li><p><strong>Conjuration
+          Savant</strong> now gives you free Conjuration spells to add to your
+          spellbook.</p></li><li><p><strong>Durable Summons</strong> is now
+          available at a lower level, and the Temporary Hit Points it grants are
+          based on your Wizard level.</p></li></ul><hr><p><strong>Design Note:
+          Conjurer Updates</strong></p><p>Here are the main updates in this
+          subclass since its appearance in Unearthed
+          Arcana:</p><ul><li><p><strong>Benign Transposition</strong> is now a
+          Bonus Action and can be used more
+          often.</p></li><li><p><strong>Durable Summons</strong> now gives the
+          summoned creature Resistance to multiple damage types while it has
+          Temporary Hit Points.</p></li><li><p><strong>Splintered
+          Summons</strong> is a new feature that allows you to summon a second
+          creature when you cast one of the summoning spells
+          listed.</p></li></ul><hr>
+      style: ''
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.K3mLPdKwBqg0A6wi'
+  - sort: 800000
+    name: Enchanter (Wizard)
+    type: subclass
+    _id: JnmHkIa5DTYiQp2J
+    system:
+      item: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdEnchanter00
+      description:
+        value: >-
+          <blockquote><p>Entrance and Beguile Others</p></blockquote><p>Your
+          magic clouds or captivates minds. Some
+          @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdEnchanter00]{Enchanters}
+          use their abilities to encourage peace and soften cruelty, while
+          others use their mind-altering magic for selfish ends. Many Enchanters
+          fall somewhere in between.</p><hr><p><strong>Design Notes: Enchanter
+          Updates</strong></p><p>Here are the main updates in this subclass
+          since its appearance in the 2014 Player’s
+          Handbook:</p><ul><li><p><strong>Enchantment Savant</strong> now gives
+          you free Enchantment spells to add to your
+          spellbook.</p></li><li><p><strong>Enchanting Talker</strong> and
+          <strong>Vexing Movement</strong> are new features that replace
+          Hypnotic Gaze, giving the Wizard new options to use in and out of
+          combat.</p></li><li><p><strong>Reflecting Charm</strong> replaces the
+          former Instinctive Charm feature; instead of compelling an attacker to
+          choose a new target, the feature now reliably reduces the damage you
+          take and might harm the attacker.</p></li><li><p><strong>Bolstering
+          Belief</strong> is a new feature to aid yourself and allies in many
+          situations.</p></li></ul><hr><p><strong>Design Notes: Enchanter
+          Updates</strong></p><p>Here are the main updates in this subclass
+          since its appearance in [Unearthed
+          Arcana]:</p><ul><li><p><strong>Hypnotic Presence</strong> replaces
+          Vexing Movement and has been redesigned to use Concentration, freeing
+          up your actions on subsequent turns.</p></li><li><p><strong>Split
+          Enchantment</strong> is available at an earlier
+          level.</p></li><li><p><strong>Instinctive Charm</strong> returns and
+          is redesigned to turn a hit against you into a miss, with the
+          potential to redirect the attack at a new
+          target.</p></li><li><p><strong>Alter Memories</strong> returns and has
+          been redesigned to allow <em>Modify Memory</em> to target multiple
+          creatures.</p></li></ul><hr>
+      style: ''
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.JnmHkIa5DTYiQp2J'
+  - sort: 900000
+    name: Necromancer (Wizard)
+    type: subclass
+    _id: ns7tOmdiJ50c0xUV
+    system:
+      item: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdNecromancer
+      description:
+        value: >-
+          <blockquote><p>Command the Powers of Death and
+          Undeath</p></blockquote><p>You explore the cosmic forces of life,
+          death, and undeath. As a
+          @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdNecromancer]{Necromancer},
+          you learn to manipulate the energy that animates all creatures. As you
+          progress, you learn to use magic to drain the life force from a
+          creature, transforming its vital energy into magical power. Many see
+          Necromancers as menacing or villainous, though not all Necromancers
+          are evil. Nevertheless, the manipulation of life and death is
+          considered taboo in many societies.</p><hr><p><strong>Design Note:
+          Necromancer Updates</strong></p><p>Here are the main updates in this
+          subclass since its appearance in the 2014 Player’s
+          Handbook:</p><ul><li><p><strong>Necromancy Savant</strong> now gives
+          you free Necromancy spells to add to your
+          spellbook.</p></li><li><p><strong>Necromancy Spellbook</strong> is a
+          new feature that incorporates a redesigned version of the prior Grim
+          Harvest feature.</p></li><li><p><strong>Grave Power</strong>,
+          <strong>Undead Secrets</strong>, and <strong>Death’s Master</strong>
+          are new features.</p></li><li><p><strong>Undead Thralls</strong> has
+          been redesigned to utilize the Summon Undead
+          spell.</p></li></ul><hr><p><strong>Design Note: Necromancer
+          Updates</strong></p><p>Here are the main updates in this subclass
+          since its last appearance in Unearthed
+          Arcana:</p><ul><li><p><strong>Necromancy Spellbook</strong> now lets
+          you use the <em>Find Familiar</em> spell to summon a Skeleton or
+          Zombie, and Grim Harvest now restores Hit Points to an Undead creature
+          of your choice.</p></li><li><p><strong>Undead Thralls</strong> has
+          been redesigned to use the <em>Animate Dead</em> spell and provides
+          additional bonuses.</p></li><li><p><strong>Harvest Undead</strong>
+          (formerly Undead Secrets) has been redesigned to restore Hit Points to
+          you when you destroy an Undead creature you
+          control.</p></li><li><p><strong>Death’s Master</strong> now allows you
+          to create bursts of necrotic energy when an Undead is reduced to 0 Hit
+          Points.</p></li></ul><hr>
+      style: ''
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.ns7tOmdiJ50c0xUV'
+  - sort: 1000000
+    name: Transmuter (Wizard)
+    type: subclass
+    _id: bVnbitxyvuWGfOzi
+    system:
+      item: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuter0
+      description:
+        value: >-
+          <blockquote><p>Transform Energy and Matter</p></blockquote><p>You
+          study spells that modify energy and matter. To you, the world is not a
+          fixed thing, but eminently mutable. Your magic gives you the tools to
+          become a smith on reality’s forge.</p><p>Some
+          @UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdTransmuter0]{Transmuters}
+          are tinkerers and pranksters. Others pursue their magical studies with
+          deadly seriousness, seeking the power of the gods to make and destroy
+          worlds.</p><hr><p><strong>Design Note: Transmuter
+          Updates</strong></p><p>Here are the main updates in this subclass
+          since its appearance in the 2014 Player’s
+          Handbook:</p><ul><li><p><strong>Transmutation Savant</strong> now
+          gives you free Transmutation spells to add to your
+          spellbook.</p></li><li><p><strong>Transmuter’s Stone</strong> is now
+          available at a lower level. You create the stone when you finish a
+          Long Rest.</p></li><li><p><strong>Wondrous Enhancement</strong> and
+          <strong>Split Transmutation</strong> are new
+          features.</p></li><li><p><strong>Potent Stone</strong> is a new
+          feature that gives you more options with your transmuter’s
+          stone.</p></li><li><p><strong>Master Transmuter</strong> is revised;
+          its Panacea choice now restores Hit Points and can remove a
+          curse.</p></li></ul><hr><p><strong>Design Note: Transmuter
+          Updates</strong></p><p>Here are the main updates in this subclass
+          since its last appearance in Unearthed
+          Arcana:</p><ul><li><p><strong>Transmuter’s Stone</strong> now gives
+          the bearer proficiency in Constitution saving throws in addition to
+          another benefit. The stone can now also be used as a Spellcasting
+          Focus.</p></li><li><p><strong>Wondrous Alteration</strong> replaces
+          Wondrous Enhancement and grants benefits to the <em>Alter Self</em>
+          spell.</p></li><li><p><strong>Empowered Transmutation</strong>
+          replaces Twinned Transmutation and applies to any Transmutation spell
+          that can be cast with a higher-level spell
+          slot.</p></li><li><p><strong>Potent Stone</strong> now grants
+          additional options for the transmutation
+          stone.</p></li><li><p><strong>Shapechanger</strong> returns, allows
+          the Wizard to modify the <em>Polymorph</em> spell when casting it on
+          themself.</p></li><li><p><strong>Master Transmuter</strong> now allows
+          you to prevent the stone’s destruction by expending a spell
+          slot.</p></li></ul><hr>
+      style: ''
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    category: null
+    _key: '!journal.pages!uaArcaneSubclass.bVnbitxyvuWGfOzi'
+  - sort: 1050000
+    name: UA2025-ArcaneSubclassesUpdate
+    type: pdf
+    _id: O39JWp9DexM8VkZN
+    system: {}
+    title:
+      show: false
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: >-
+      modules/UA2025-ArcaneSubclasses/assets/pdfs/UA2025-ArcaneSubclassesUpdate.pdf
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!journal.pages!uaArcaneSubclass.O39JWp9DexM8VkZN'
+folder: null
+sort: 0
+ownership:
+  default: 0
+flags:
+  core:
+    locked: true
+    sheetClass: dnd-players-handbook.PlayersHandbookJournalSheet
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471397330
+  modifiedTime: 1774471781252
+  lastModifiedBy: dnd5ebuilder0000
+categories: []
+_key: '!journal!uaArcaneSubclass'

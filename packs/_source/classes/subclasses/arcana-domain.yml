@@ -1,0 +1,87 @@
+folder: enRMGLXpMJheNlU5
+name: Arcana Domain
+type: subclass
+_id: uaclcArcanaDomai
+img: modules/UA2025-ArcaneSubclasses/assets/icons/classes/arcana.webp
+system:
+  description:
+    value: >-
+      <blockquote><p>Blend Conviction with Arcane Power</p></blockquote><p>Magic
+      suffuses the multiverse and fuels both destruction and creation. Clerics
+      with this domain view magical knowledge not as power to be used in pursuit
+      of personal ends, but as a gift they have the responsibility to
+      share.</p><p>Gods associated with the Arcana Domain know the secrets and
+      potential of magic intimately. These gods are often connected to
+      knowledge, as learning and arcane power tend to go hand-in-hand, or to
+      secrecy or power.</p>
+    chat: ''
+  identifier: arcana
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: 3p7rPr1ebMM7A4o9
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaclcArcanaSpell
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaclcArcaneIniti
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaclcModifyMagic
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: ''
+      hint: ''
+    - type: ItemGrant
+      _id: pHM5tzKTvxga4Kmo
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaclcDispellingR
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 6
+      title: ''
+      hint: ''
+    - type: ItemGrant
+      _id: 8kXmpbuRTRZUhXnp
+      configuration:
+        items:
+          - optional: false
+            uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaclcArcaneMaste
+        optional: false
+        spell: null
+      value: {}
+      level: 17
+      title: ''
+      hint: ''
+  classIdentifier: cleric
+  spellcasting:
+    progression: none
+    preparation:
+      formula: ''
+    ability: ''
+effects: []
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471692545
+  modifiedTime: 1774471915418
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaclcArcanaDomai'

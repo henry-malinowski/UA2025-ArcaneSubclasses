@@ -1,0 +1,322 @@
+folder: ruUJ3IBKmm07XVJU
+name: Master Transmuter
+type: feat
+_id: uawzdMasterTrans
+img: icons/magic/perception/orb-crystal-ball-scrying.webp
+system:
+  activities:
+    7SgQRkf24jygU46a:
+      type: heal
+      name: Panacea
+      _id: 7SgQRkf24jygU46a
+      sort: 100000
+      activation:
+        type: action
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: true
+          max: '9'
+        spellSlot: true
+        targets:
+          - type: spellSlots
+            value: '1'
+            target: '5'
+            scaling:
+              mode: level
+              formula: ''
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: any
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: ''
+          special: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      healing:
+        number: null
+        denomination: null
+        types:
+          - healing
+        custom:
+          enabled: false
+          formula: 2*@classes.wizard.levels
+        scaling:
+          number: 1
+          mode: ''
+        bonus: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    6HkPTHO7LsW3ZxIV:
+      type: cast
+      _id: 6HkPTHO7LsW3ZxIV
+      sort: 300000
+      activation:
+        type: action
+        value: null
+        override: true
+        condition: ''
+      consumption:
+        scaling:
+          allowed: true
+          max: '9'
+        spellSlot: true
+        targets:
+          - type: spellSlots
+            value: '1'
+            target: '5'
+            scaling:
+              mode: level
+              formula: ''
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      range:
+        override: false
+        units: self
+      target:
+        template:
+          contiguous: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      spell:
+        challenge:
+          attack: null
+          save: null
+          override: false
+        level: 5
+        properties:
+          - material
+        spellbook: false
+        uuid: Compendium.dnd-players-handbook.spells.Item.phbsplRaiseDead0
+        ability: ''
+      name: Restore Life
+      img: systems/dnd5e/icons/svg/schools/necromancy.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    q2amrtmJhZfPU9k2:
+      type: utility
+      _id: q2amrtmJhZfPU9k2
+      sort: 400000
+      activation:
+        type: action
+        value: null
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: true
+          max: '9'
+        spellSlot: true
+        targets:
+          - type: spellSlots
+            value: '1'
+            target: '5'
+            scaling:
+              mode: level
+              formula: ''
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        override: false
+        units: self
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: Roll deaged appearance
+        formula: 3d10
+      name: Restore Youth
+      img: systems/dnd5e/icons/svg/trait-saves.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    AGmhUrz3GjaXFuVC:
+      type: utility
+      _id: AGmhUrz3GjaXFuVC
+      sort: 0
+      activation:
+        type: action
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: true
+          max: '9'
+        spellSlot: true
+        targets:
+          - type: spellSlots
+            value: '1'
+            target: '5'
+            scaling:
+              mode: level
+              formula: ''
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      name: Major Transformation
+      img: systems/dnd5e/icons/svg/schools/transmutation.svg
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>While you carry your Transmuter’s Stone, you can take a Magic action to
+      consume the reserve of transmutation magic stored inside and choose one of
+      the following benefits. After you use your Transmuter’s Stone in this way,
+      the stone crumbles to dust. You can prevent the stone from crumbling by
+      expending a level 5+ spell slot as part of the Magic action you take using
+      this feature.</p><p><em><strong>Major Transformation.</strong></em> You
+      can transmute one nonmagical object—no larger than a 10-foot Cube or eight
+      connected 5-foot Cubes—into another nonmagical object of similar size and
+      mass and of equal or lesser value. You must spend 10 minutes handling the
+      object to transform it.</p><p><em><strong>Panacea.</strong></em> You touch
+      a creature as part of this Magic action, and the target regains a number
+      of Hit Points equal to half its Hit Point maximum (round down). The target
+      is cured of all magical contagions, and any curses affecting the target
+      are lifted, including the target’s Attunement to a cursed item. If the
+      target has the Poisoned or Petrified conditions, those conditions
+      end.</p><p><em><strong>Restore Life.</strong></em> You cast the Raise Dead
+      spell without expending a spell slot, using the stone in place of the
+      required Material components.</p><p><em><strong>Restore
+      Youth.</strong></em> You touch one willing creature as part of this Magic
+      action, and the target’s Exhaustion level, if any, decreases to 0 and it
+      permanently appears [[/r 3d10]] years younger, to a minimum of young
+      adulthood.</p><section class="secret"
+      id="secret-HqAbdZohqbroUWC5"><p><strong>Foundry Note</strong></p><p>Use of
+      this feature consumes a 5th level spell slot. Consume usage may be
+      unchecked to instead allow the Transmuter's Stone to crumble to dust. The
+      current holder of the stone or the gamemaster will need to delete the item
+      from the holder's sheet.</p></section>
+    chat: ''
+  identifier: master-transmuter
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 14
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Transmuter
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472364810
+  modifiedTime: 1774472364810
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdMasterTrans'

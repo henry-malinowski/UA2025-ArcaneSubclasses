@@ -1,0 +1,131 @@
+folder: 7RsWeF4Wijwb6wpQ
+name: Ancestor's Lore
+type: feat
+_id: uascrAncestorsLo
+img: icons/sundries/documents/document-letter-blue.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You use your force of personality to channel your ancestor’s knowledge.
+      When you make an Intelligence check, you gain a bonus to the check equal
+      to your Charisma modifier (minimum of +1).</p><p>You also gain proficiency
+      in one of these skills of your choice: Arcana, History, Investigation,
+      Nature, or Religion.</p>
+    chat: ''
+  identifier: ancestors-lore
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclasses
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: Trait
+      _id: IAGFNm8V6fQtzNpY
+      configuration:
+        allowReplacements: false
+        choices:
+          - count: 1
+            pool:
+              - skills:arc
+              - skills:his
+              - skills:inv
+              - skills:nat
+              - skills:rel
+        grants: []
+        mode: default
+      value:
+        chosen: []
+      level: 3
+      title: Ancestor's Lore
+      hint: >-
+        You also gain proficiency in one of these skills of your choice: Arcana,
+        History, Investigation, Nature, or Religion.
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 3
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Ansestral Sorcery
+  type:
+    value: class
+    subtype: ''
+effects:
+  - name: Ancestor's Lore
+    img: icons/sundries/documents/document-symbol-eye.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uascrAncestorsLo
+    _id: gIyFFcXReNJxMawq
+    type: base
+    system: {}
+    changes:
+      - key: system.skills.arc.bonuses.check
+        mode: 2
+        value: (max(1,@abilities.cha.mod))
+        priority: null
+      - key: system.skills.his.bonuses.check
+        mode: 2
+        value: (max(1,@abilities.cha.mod))
+        priority: null
+      - key: system.skills.inv.bonuses.check
+        mode: 2
+        value: (max(1,@abilities.cha.mod))
+        priority: null
+      - key: system.skills.nat.bonuses.check
+        mode: 2
+        value: (max(1,@abilities.cha.mod))
+        priority: null
+      - key: system.skills.rel.bonuses.check
+        mode: 2
+        value: (max(1,@abilities.cha.mod))
+        priority: null
+    disabled: false
+    duration:
+      startTime: null
+      seconds: null
+      combat: null
+      rounds: null
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uascrAncestorsLo.gIyFFcXReNJxMawq'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471833162
+  modifiedTime: 1774471833291
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uascrAncestorsLo'

@@ -1,0 +1,87 @@
+folder: n2WONV1GYmCgB7wK
+name: Celestial Tattoo
+type: feat
+_id: uamnkCelestialTa
+img: icons/magic/light/explosion-star-glow-blue-purple.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>You gain an additional magic tattoo depicting a celestial phenomenon.
+      Choose a tattoo from the following
+      options.</p><ul><li><p>@UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooComet000]{Comet
+      Tattoo}</p></li><li><p>@UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooEclipse0]{Eclipse
+      Tattoo}</p></li><li><p>@UUID[Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooSunburst]{Sunburst
+      Tattoo}</p></li></ul><section class="secret"
+      id="secret-DhAKlep9dSnHQ1Ea"><p><strong>Foundry Note</strong></p><p>Drag
+      the compendium references from this feature to your sheet to gain the
+      tattoos.</p></section>
+    chat: ''
+  identifier: celestial-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemChoice
+      _id: VZeUxa9IEaca3w26
+      configuration:
+        allowDrops: false
+        choices:
+          '6':
+            count: 1
+            replacement: false
+        pool:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooComet000
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooEclipse0
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooSunburst
+        restriction:
+          list: []
+          type: class
+          subtype: magicTattoos
+        spell: null
+        type: feat
+      value:
+        added: {}
+        replaced: {}
+      title: ''
+      hint: ''
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 6
+    repeatable: false
+    items: []
+  properties:
+    - trait
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    riders:
+      activity: []
+      effect: []
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774472316311
+  modifiedTime: 1774472316311
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uamnkCelestialTa'

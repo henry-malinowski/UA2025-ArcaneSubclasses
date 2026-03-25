@@ -1,0 +1,111 @@
+folder: enRMGLXpMJheNlU5
+name: Conjurer
+type: subclass
+_id: uawzdConjurer000
+img: modules/UA2025-ArcaneSubclasses/assets/icons/classes/conjurer.webp
+system:
+  description:
+    value: >-
+      <blockquote><p>Step Across Space and Call Creatures from Thin
+      Air</p></blockquote><p>You consider distance and matter to be flexible
+      guidelines rather than physical laws. Conjurers harness the power of magic
+      that moves creatures instantly through space and summons creatures to
+      fight on their behalf.</p>
+    chat: ''
+  identifier: conjurer
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement:
+    - type: ItemGrant
+      _id: c46rJbRJgCiJ4at6
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdBenignTrans
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdSavantConju
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 3
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: lW9zieEMdQPCUiV3
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdDistantTran
+            optional: false
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdDurableSumm
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 6
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: ZZSze8ZRw6aBrkqE
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdFocusedConj
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 10
+      title: Subclass Features
+      hint: ''
+    - type: ItemGrant
+      _id: rfOhgEPmAaKilgl6
+      configuration:
+        items:
+          - uuid: Compendium.UA2025-ArcaneSubclasses.classes.Item.uawzdSplinteredS
+            optional: false
+        optional: false
+        spell: null
+      value: {}
+      level: 14
+      title: Subclass Features
+      hint: ''
+    - type: ScaleValue
+      title: Benign Transposition Range
+      _id: vDskKOqVMa83rsch
+      configuration:
+        identifier: ''
+        type: distance
+        distance:
+          units: ft
+        scale:
+          '3':
+            value: 30
+          '6':
+            value: 60
+      value: {}
+      hint: ''
+  classIdentifier: wizard
+  spellcasting:
+    progression: none
+    preparation:
+      formula: ''
+    ability: ''
+effects: []
+sort: 106250
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471708984
+  modifiedTime: 1774472058360
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uawzdConjurer000'

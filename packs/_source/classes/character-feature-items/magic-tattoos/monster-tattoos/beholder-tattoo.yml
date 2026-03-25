@@ -1,0 +1,230 @@
+folder: GEQGVwgZCrX4bkry
+name: Beholder Tattoo
+type: feat
+_id: uaTattooBeholder
+img: icons/creatures/eyes/slime-stalks-yellow-purple.webp
+system:
+  activities:
+    WEiVSU07DDDcpA3r:
+      type: utility
+      name: Take Flight
+      _id: WEiVSU07DDDcpA3r
+      sort: 0
+      activation:
+        type: action
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        chatFlavor: ''
+      duration:
+        units: minute
+        concentration: false
+        override: false
+        value: '10'
+      effects:
+        - _id: 7Cqegdfe49XmeyfL
+          level: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+    VkWgr2DCPFSPp7jd:
+      type: attack
+      name: Eye Rays
+      _id: VkWgr2DCPFSPp7jd
+      sort: 0
+      activation:
+        type: action
+        override: false
+        condition: ''
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: Compendium.dnd-players-handbook.classes.Item.phbmnkMonksFocus
+            scaling: {}
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '120'
+      target:
+        template:
+          contiguous: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creatureOrObject
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      attack:
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: ''
+          classification: ''
+        ability: wis
+        bonus: ''
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts:
+          - custom:
+              enabled: true
+              formula: '@scale.monk.die.die + @abilities.wis.mod'
+            number: null
+            denomination: null
+            bonus: ''
+            types:
+              - force
+            scaling:
+              number: 1
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  description:
+    value: >-
+      <p>At the start of your turn, you can expend 1 Focus Point to gain a Fly
+      Speed equal to your Speed for 10 minutes. While you have this Fly Speed,
+      you can hover.</p><p>Additionally, as a Magic action, you can expend 1
+      Focus Point to fire four rays from your eyes. You can fire them at one
+      target you can see within 120 feet or at several. Make a ranged spell
+      attack for each ray, using Wisdom as your spellcasting ability. On a hit,
+      the attack deals Force damage equal to one roll of your Martial Arts die
+      plus your Wisdom modifier.</p>
+    chat: ''
+  identifier: beholder-tattoo
+  source:
+    revision: 2
+    rules: '2024'
+    book: UA2025-ArcaneSubclassesUpdate
+    page: ''
+    custom: ''
+    license: ''
+  advancement: []
+  cover: null
+  crewed: false
+  enchant: {}
+  prerequisites:
+    level: 17
+    repeatable: false
+    items: []
+  properties: []
+  requirements: Tattooed Warrior
+  type:
+    value: class
+    subtype: magicTattoos
+effects:
+  - name: Beholder Tattoo
+    img: icons/creatures/eyes/slime-stalks-yellow-purple.webp
+    origin: Compendium.UA2025-ArcaneSubclasses.classes.Item.uaTattooBeholder
+    transfer: false
+    _id: 7Cqegdfe49XmeyfL
+    type: base
+    system: {}
+    changes:
+      - key: system.attributes.movement.fly
+        mode: 4
+        value: '40'
+        priority: null
+      - key: system.attributes.movement.hover
+        mode: 5
+        value: 'true'
+        priority: null
+    disabled: false
+    duration:
+      startTime: null
+      combat: null
+      seconds: 600
+      rounds: 60
+      turns: null
+      startRound: null
+      startTurn: null
+    description: ''
+    tint: '#ffffff'
+    statuses:
+      - flying
+    sort: 0
+    flags:
+      dnd5e:
+        riders:
+          statuses: []
+    _stats:
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '13.351'
+      systemId: dnd5e
+      systemVersion: 5.2.5
+      lastModifiedBy: null
+    _key: '!items.effects!uaTattooBeholder.7Cqegdfe49XmeyfL'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '13.351'
+  systemId: dnd5e
+  systemVersion: 5.2.5
+  createdTime: 1774471594103
+  modifiedTime: 1774471594227
+  lastModifiedBy: dnd5ebuilder0000
+_key: '!items!uaTattooBeholder'
