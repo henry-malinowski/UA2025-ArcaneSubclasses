@@ -2,10 +2,5 @@
 packs/*
 !packs/_source/
 
-# ignore log files
-packs/**/LOG
-packs/**/LOG.old
-packs/**/*.log
-
 # Node
 node_modules/
