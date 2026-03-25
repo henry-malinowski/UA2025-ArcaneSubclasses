@@ -1,4 +1,4 @@
-import { onRenderItemSheetOtherAbility, onPostUseActivityOtherAbility } from "./recovery-other-ability.js";
+import { onRenderItemSheetOtherAbility, onPostUseActivityOtherAbility } from "./recovery-other-ability.mjs";
 
 Hooks.once("init", () => {
   CONFIG.DND5E.featureTypes.class.subtypes.magicTattoos = "Magic Tattoos";
@@ -22,5 +22,5 @@ Hooks.once("init", () => {
     Hooks.on("dnd5e.postUseActivity", onPostUseActivityOtherAbility);
   }
   
-  console.log("ua2025-arcane-subclasses.js hooked");
+  console.log("ua2025-arcane-subclasses.mjs hooked");
 });
